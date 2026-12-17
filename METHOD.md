@@ -1,0 +1,32 @@
+# How we count
+
+## Source
+
+The record starts with the award file published by SBIR.gov. It lists every Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) award, with the company, award title, agency, phase, year, amount, city, state and company-reported head count.
+
+## Steps
+
+1. Keep awards from fiscal year 2016 onward.
+2. Place each award in a field when its title names the field. The rules are in `pipeline/fields.py`. One award can fall in more than one field.
+3. Group awards by company, using the federal Unique Entity ID (UEI) when the file has one, and the company name plus state when it does not.
+4. For each company, add up matched awards and dollars, note the first and last award year, and keep the most recent head count the company reported.
+5. Write one row per company, one row per award, and a summary for each field.
+
+## What the counts leave out
+
+- **Awards whose titles do not name a field.** A satellite project titled only by its sensor is missed. Every total is a floor.
+- **Other federal money.** Grants and contracts outside SBIR and STTR are not in this release. USAspending.gov is next.
+- **State money.** Planned.
+- **Inflation.** Dollars are as awarded.
+
+## Head counts
+
+People employed come from the source file, as each company reported them at award time. They are not independently checked until a company verifies its listing.
+
+## Verification
+
+Companies can confirm their own figures by writing to dispatch@themillikelvin.com. When the federal record and the company's answer match, the listing is marked Verified. Verification never changes the federal figures. It adds a second, company-confirmed layer.
+
+## Where AI is used
+
+AI helps read the public files and match awards to companies. A person checks the figures before anything is published. The field rules in this repository are plain patterns, so anyone can read and test them.
