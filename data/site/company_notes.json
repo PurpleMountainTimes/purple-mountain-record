@@ -572,6 +572,86 @@
     ]
    ],
    "checked": "2026-12-18"
+  },
+  "sparta-software-corp-ca": {
+   "type": "acquired",
+   "date": "2024-10-31",
+   "text": "The federal file lists Sparta Software Corp with the website spartascience.com. Oura, the smart ring maker, bought Sparta Science in October 2024 and ended production of its force plates at the end of 2024. That website now redirects to ouraring.com.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2024/10/31/oura-buys-sparta-science-its-third-acquisition-in-two-years"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/pro/health-tech-deals/2024/10/31/oura-acquires-movement-data-platform-sparta-science"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "array-information-technology-inc-md": {
+   "type": "acquired",
+   "date": "2021-10-01",
+   "text": "CGI Federal bought Array in October 2021, adding about 275 people. CGI reported a purchase price of about C$60 million. Its website now redirects to cgi.com.",
+   "sources": [
+    [
+     "Washington Technology",
+     "https://washingtontechnology.com/2021/10/cgi-federal-eyes-digital-modernization-growth-through-array-purchase/359637/"
+    ],
+    [
+     "CGI SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1061574/000119312523296799/d377929dex992.htm"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "si2-technologies-inc-ma": {
+   "type": "acquired",
+   "date": "2022-09-13",
+   "text": "Antenna Research Associates (ARA) bought SI2 Technologies in September 2022. SI2 runs as a wholly owned subsidiary and stayed in Billerica, Massachusetts. Its website now redirects to ara-inc.com.",
+   "sources": [
+    [
+     "PR Newswire",
+     "https://prnewswire.com/news-releases/antenna-research-associates-acquires-si2-technologies-301622718.html"
+    ],
+    [
+     "Washington Technology",
+     "https://www.washingtontechnology.com/companies/2022/09/communication-tech-makers-join-forces-acquisition/377141"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "sparkcognition-inc-tx": {
+   "type": "renamed",
+   "date": "2024-10-17",
+   "text": "SparkCognition renamed itself Avathon in October 2024 and moved its headquarters from Austin to the San Francisco Bay Area. Its website now redirects to avathon.com.",
+   "sources": [
+    [
+     "Modern Materials Handling",
+     "https://www.mmh.com/article/sparkcognition_rebrands_as_avathon_releases_industrial_ai_platform/predictive_maintenance"
+    ],
+    [
+     "SmartBranding",
+     "https://smartbranding.com/?p=23903"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "coherent-technical-services-inc-md": {
+   "type": "acquired",
+   "date": "2026-01-20",
+   "text": "Falfurrias Capital Partners, a private equity firm, bought Coherent Technical Services (CTSi) in January 2026. Its website now redirects to aetheraerospace.com.",
+   "sources": [
+    [
+     "FOCUS Investment Banking",
+     "https://focusbankers.com/?p=32904"
+    ],
+    [
+     "PrivSource",
+     "https://www.privsource.com/acquisitions/deal/X0Sn08"
+    ]
+   ],
+   "checked": "2026-12-18"
   }
  }
 }
