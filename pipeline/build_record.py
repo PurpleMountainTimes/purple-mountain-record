@@ -40,6 +40,7 @@ COLUMNS = {
     "website": ["Company Website", "Website"],
     "city": ["City"],
     "state": ["State"],
+    "zip": ["Zip", "ZIP", "Zip Code"],
 }
 
 FIRST_YEAR = 2016
@@ -161,6 +162,7 @@ def build(src, out_dir, state_filter=None, first_year=FIRST_YEAR, last_year=LAST
                     "uei": uei,
                     "city": get(row, "city"),
                     "state": state,
+                    "zip": get(row, "zip")[:5],
                     "website": site(get(row, "website")),
                     "employees": 0,
                     "awards": 0,
@@ -197,11 +199,11 @@ def build(src, out_dir, state_filter=None, first_year=FIRST_YEAR, last_year=LAST
     with open(os.path.join(out_dir, "companies.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["company", "uei", "city", "state", "website", "employees_reported",
-                    "matched_awards", "matched_dollars", "first_year", "last_year", "fields"])
+                    "matched_awards", "matched_dollars", "first_year", "last_year", "fields", "zip"])
         for c in rows:
             w.writerow([c["company"], c["uei"], c["city"], c["state"], c["website"], c["employees"],
                         c["awards"], round(c["dollars"]), c["first_year"], c["last_year"],
-                        ";".join(f for f in FIELDS if f in c["fields"])])
+                        ";".join(f for f in FIELDS if f in c["fields"]), c["zip"]])
 
     awards.sort(key=lambda a: (a["state"], a["company"], a["year"]))
     with open(os.path.join(out_dir, "awards.csv"), "w", newline="", encoding="utf-8") as f:

@@ -80,7 +80,7 @@ def main():
             [s, int(w["year"]), ag, w["program"], w["phase"], amt, w["title"], w["fields"]])
 
     cols = ["slug", "name", "city", "state", "fields", "awards", "dollars",
-            "people", "first", "last", "website", "agency"]
+            "people", "first", "last", "website", "agency", "zip"]
     rows = []
     for c in companies:
         s = slugs[company_key(c["uei"], c["company"], c["state"])]
@@ -88,7 +88,7 @@ def main():
         rows.append([s, c["company"], nice_city(c["city"]), c["state"], c["fields"],
                      int(c["matched_awards"]), int(c["matched_dollars"]),
                      int(c["employees_reported"] or 0), int(c["first_year"]),
-                     int(c["last_year"]), c["website"], top])
+                     int(c["last_year"]), c["website"], top, c.get("zip", "")])
     rows.sort(key=lambda r: -r[6])
 
     os.makedirs(os.path.join(a.out, "states"), exist_ok=True)
