@@ -16,6 +16,130 @@
     ]
    ],
    "checked": "2026-12-18"
+  },
+  "blue-canyon-technologies-inc-co": {
+   "type": "acquired",
+   "date": "2026-11-27",
+   "text": "Raytheon, now part of RTX, bought Blue Canyon Technologies in 2020. MDA Space of Canada bought it from RTX in a deal that closed in November 2026, valued at about $620 million when announced in June, and is renaming it MDA Space USA. Its website now redirects to mdaspaceusa.com.",
+   "sources": [
+    [
+     "Quartz",
+     "https://qz.com/mda-space-blue-canyon-technologies-raytheon-acquisition-062226"
+    ],
+    [
+     "GovConWire",
+     "https://www.govconwire.com/articles/mda-space-blue-canyon-technologies-acquisition"
+    ],
+    [
+     "ColoradoBiz",
+     "https://coloradobiz.com/mda-space-acquires-colorado-blue-canyon-technologies/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "colorado-engineering-inc-co": {
+   "type": "acquired",
+   "date": "2021-10-01",
+   "text": "CAES bought Colorado Engineering in October 2021. Honeywell bought CAES in September 2024 for about $1.9 billion. Colorado Engineering's website now redirects to Honeywell Aerospace.",
+   "sources": [
+    [
+     "Business Wire",
+     "https://www.businesswire.com/news/home/20211001005585/en"
+    ],
+    [
+     "Honeywell",
+     "https://www.honeywell.com/us/en/news/press-releases/2024/09/honeywell-completes-acquisition-of-caes"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "roccor-llc-co": {
+   "type": "acquired",
+   "date": "2020-10-28",
+   "text": "Redwire bought Roccor in October 2020. Roccor's website now redirects to rdw.com.",
+   "sources": [
+    [
+     "Redwire SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1819810/000181981022000021/rdw-20210930.htm"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "oakman-aerospace-inc-co": {
+   "type": "acquired",
+   "date": "2021-01-15",
+   "text": "Redwire bought Oakman Aerospace in January 2021. Oakman's website now redirects to rdw.com.",
+   "sources": [
+    [
+     "Redwire SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1819810/000181981022000021/rdw-20210930.htm"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "atmospheric-space-technology-research-associates-llc-co": {
+   "type": "acquired",
+   "date": "2023-11-29",
+   "text": "Renamed Orion Space Solutions in 2022. Arcfield, a Virginia defense contractor, bought it in November 2023. Its website now redirects to arcfield.com.",
+   "sources": [
+    [
+     "SpaceNews",
+     "https://spacenews.com/defense-and-intelligence-contractor-arcfield-acquires-orion-space-solutions/"
+    ],
+    [
+     "BizWest",
+     "https://bizwest.com/?p=373063"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "eos-energetics-inc-co": {
+   "type": "acquired",
+   "date": "2025-11-20",
+   "text": "The federal file lists EOS Energetics in Penrose with the website estesenergetics.com. Voyager Technologies of Denver bought Estes Energetics of Penrose in November 2025, terms not disclosed, and that website now redirects to voyagertechnologies.com. We are still confirming that EOS Energetics and Estes Energetics are the same company.",
+   "sources": [
+    [
+     "Business Wire",
+     "https://www.businesswire.com/news/home/20251120249499/en"
+    ],
+    [
+     "Washington Technology",
+     "https://washingtontechnology.com/companies/2025/11/voyager-acquires-rocket-motor-energetics-supplier/409660"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "synaptech-llc-co": {
+   "type": "acquired",
+   "date": "2022-12-01",
+   "text": "LMI, a Virginia consulting firm, bought Synaptech in December 2022. Terms were not disclosed. Synaptech's website now redirects to lmisolutions.com.",
+   "sources": [
+    [
+     "LMI",
+     "https://lmi.org/press-release/lmi-expands-presence-space-industry-acquiring-synaptech"
+    ],
+    [
+     "Washington Technology",
+     "https://washingtontechnology.com/companies/2022/12/lmi-forms-space-business-through-acquisition/380344/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "atomos-nuclear-and-space-corporation-co": {
+   "type": "acquired",
+   "date": "2025-04-24",
+   "text": "Katalyst Space Technologies of Flagstaff, Arizona, bought Atomos Space, announced in April 2025. Terms were not disclosed. Katalyst kept the Broomfield spacecraft factory.",
+   "sources": [
+    [
+     "Payload",
+     "https://payloadspace.com/katalyst-acquires-otv-startup-atomos/"
+    ],
+    [
+     "Space Insider",
+     "https://spaceinsider.tech/?p=29604"
+    ]
+   ],
+   "checked": "2026-12-18"
   }
  }
 }
