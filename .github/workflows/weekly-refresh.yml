@@ -54,6 +54,7 @@ jobs:
           cp data/national/summary.csv data/national_summary.csv
           python pipeline/build_record.py award_data.csv --out data/sample/colorado --state CO
           python pipeline/build_site_data.py data/national --out data/site
+          python pipeline/build_desk.py --site data/site --summaries data/desk/summaries --out data/site/desk
 
       - name: Open a pull request if anything changed
         env:

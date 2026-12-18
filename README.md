@@ -15,6 +15,8 @@ The record powers [summitpurple.com](https://summitpurple.com), an online public
 | `data/national/` | The full national record: every company and every matched award, fiscal 2016 to 2025 |
 | `data/site/` | The same record as small JSON files that summitpurple.com loads for search, company pages and state pages |
 | `pipeline/build_site_data.py` | Turns the record into those JSON files |
+| `pipeline/build_desk.py`, `data/site/desk/` | Funding Desk: a sourced story lead for every company, and plain-language summaries where drafted |
+| `data/desk/summaries/` | Plain-language summaries drafted by an AI model from award titles, labeled until an editor checks them. Colorado first |
 | `data/site/verified.json` | Companies that confirmed their own figures, with the date |
 | `data/REFRESH_LOG.md` | Every weekly refresh that changed the record |
 | `.github/workflows/weekly-refresh.yml` | Checks the SBIR.gov file every Monday and opens a pull request when the record changes |

@@ -2,6 +2,12 @@
 
 We post changes here with every release. Data changes from the weekly refresh are in `data/REFRESH_LOG.md`.
 
+## Unreleased
+
+- Funding Desk: a story lead for every company, written from the record by fixed rules, and AI-drafted plain-language summaries for Colorado's 178 companies, labeled as not yet checked.
+- Each company's ZIP code, for look-up by place.
+- The record is built straight from the live SBIR.gov file without abstracts.
+
 ## 0.2.0, December 2026
 
 - Weekly refresh: every Monday a check downloads the SBIR.gov file, rebuilds the record and opens a pull request when anything changed.
