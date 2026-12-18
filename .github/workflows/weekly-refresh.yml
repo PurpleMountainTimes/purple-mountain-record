@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
 
 jobs:
   refresh:
@@ -24,6 +25,23 @@ jobs:
 
       - name: Check the field rules
         run: python tests/test_fields.py
+
+      - name: Describe the source file
+        run: |
+          ls -l award_data.csv
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import csv, collections, sys
+          csv.field_size_limit(sys.maxsize)
+          r = csv.DictReader(open("award_data.csv", encoding="utf-8", errors="replace"))
+          print("Columns:", ", ".join(r.fieldnames or []))
+          years = collections.Counter(row.get("Award Year", "") for row in r)
+          print()
+          print("| Award Year | Rows |")
+          print("|---|---|")
+          for y in sorted(years):
+              if y >= "2014":
+                  print(f"| {y} | {years[y]:,} |")
+          PY
 
       - name: Build the record
         run: |
@@ -50,5 +68,7 @@ jobs:
           git add data
           git commit -m "Weekly refresh $day"
           git push origin "refresh-$day"
-          gh pr create --title "Weekly refresh $day" --body-file refresh_note.md --base main --head "refresh-$day" \
-            || echo "Branch refresh-$day pushed. Open the pull request by hand." >> "$GITHUB_STEP_SUMMARY"
+          if ! gh pr create --title "Weekly refresh $day" --body-file refresh_note.md --base main --head "refresh-$day"; then
+            { echo; echo "Review the branch: https://github.com/$GITHUB_REPOSITORY/compare/main...refresh-$day"; } >> refresh_note.md
+            gh issue create --title "Weekly refresh $day: review before merging" --body-file refresh_note.md
+          fi

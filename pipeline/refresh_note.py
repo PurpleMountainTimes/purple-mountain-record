@@ -46,6 +46,22 @@ def main():
             else:
                 cells.append(now)
         lines.append(f"| {field} | " + " | ".join(cells) + " |")
+    # Awards by fiscal year, old and new, so a short or stale source file shows up at once.
+    def by_year(text):
+        out = {}
+        for r in csv.DictReader(io.StringIO(text)):
+            out[r["year"]] = out.get(r["year"], 0) + 1
+        return out
+    try:
+        old_aw = subprocess.run(["git", "show", "HEAD:data/national/awards.csv"], capture_output=True,
+                                text=True, check=True).stdout
+    except subprocess.CalledProcessError:
+        old_aw = "year\n"
+    oy, ny = by_year(old_aw), by_year(open("data/national/awards.csv", encoding="utf-8").read())
+    lines += ["", "| Fiscal year | Matched awards |", "|---|---|"]
+    for y in sorted(set(oy) | set(ny)):
+        a, b = oy.get(y, 0), ny.get(y, 0)
+        lines.append(f"| {y} | {b:,}" + (f" (was {a:,})" if a != b else "") + " |")
     lines += ["", "Totals changed." if changed else "Totals unchanged. Award details may have changed.",
               "Source: SBIR.gov award file. SBIR.gov updates it monthly; we check it every week.", ""]
     entry = "\n".join(lines)
