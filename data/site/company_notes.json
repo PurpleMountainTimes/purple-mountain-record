@@ -652,6 +652,70 @@
     ]
    ],
    "checked": "2026-12-18"
+  },
+  "crgo-inc-ma": {
+   "type": "renamed",
+   "date": "2026-03-23",
+   "text": "Crgo now operates as Enigma Aerospace, a defense company building autonomous cargo aircraft. It announced the new name when it came out of stealth in March 2026. Its website now redirects to enigma.aero.",
+   "sources": [
+    [
+     "Airframer",
+     "https://www.airframer.com/news/release/enigma-aerospace-emerges-from-stealth-to-build-autonomous-logistics"
+    ],
+    [
+     "CB Insights",
+     "https://www.cbinsights.com/company/crgo"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "spectral-md-inc-tx": {
+   "type": "renamed",
+   "date": "2023-09-12",
+   "text": "Spectral MD became Spectral AI in September 2023, when it listed on the Nasdaq through a merger with Rosecliff Acquisition Corp. I. Former Spectral MD shareholders own most of the company. Its website now redirects to spectral-ai.com.",
+   "sources": [
+    [
+     "Spectral AI investor release",
+     "https://investors.spectral-ai.com/news-releases/news-release-details/artificial-intelligence-driven-predictive-medical-diagnostics"
+    ],
+    [
+     "Spectral AI investor FAQ",
+     "https://investors.spectral-ai.com/ir-resources/faqs"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "blue-aether-inc-fl": {
+   "type": "acquired",
+   "date": "2026-08-07",
+   "text": "Blue Aether renamed itself BOOMSLANG Aerospace in 2026. NexTech Solutions, a Tampa defense contractor backed by Clairvest, bought it in August 2026. Its website now redirects to nextechsol.com.",
+   "sources": [
+    [
+     "Pulse 2.0",
+     "https://pulse2.com/nextech-solutions-acquires-boomslang-aerospace-as-fifth-deal-since-clairvest-investment/"
+    ],
+    [
+     "Dealroom",
+     "https://app.dealroom.co/companies/boomslang_aerospace"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "healcisio-inc-ca": {
+   "type": "renamed",
+   "date": "2024-12-20",
+   "text": "Healcisio renamed itself Clairyon in December 2024 and named a new chief executive. Its website now redirects to clairyon.com.",
+   "sources": [
+    [
+     "Citybiz (PR Newswire release)",
+     "https://www.citybiz.co/?p=641804"
+    ],
+    [
+     "CB Insights",
+     "https://www.cbinsights.com/company/healcisio/"
+    ]
+   ],
+   "checked": "2026-12-18"
   }
  }
 }
