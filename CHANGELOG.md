@@ -2,6 +2,11 @@
 
 We post changes here every month.
 
+## Unreleased
+
+- Full national record in `data/national/`: 3,257 companies and 8,473 matched awards.
+- `pipeline/build_site_data.py` and `data/site/`: search index and one awards file per state, used by the site.
+
 ## 0.1.1, December 2026
 
 The repository and the site now show the same count.

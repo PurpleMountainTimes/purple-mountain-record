@@ -12,6 +12,9 @@ The record powers [summitpurple.com](https://summitpurple.com), an online public
 | `pipeline/fields.py` | The rules that place an award in a field |
 | `data/sample/colorado/` | The record for Colorado, ready to open |
 | `data/national_summary.csv` | National totals for each field |
+| `data/national/` | The full national record: every company and every matched award, fiscal 2016 to 2025 |
+| `data/site/` | The same record as small JSON files that summitpurple.com loads for search, company pages and state pages |
+| `pipeline/build_site_data.py` | Turns the record into those JSON files |
 | `tests/test_fields.py` | Checks for the field rules |
 | `METHOD.md` | How we count, and what the counts leave out |
 
