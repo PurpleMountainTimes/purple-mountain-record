@@ -30,7 +30,7 @@ Open `data/sample/colorado/companies.csv` in any spreadsheet. Each row is one co
 
 You need Python 3.9 or later. No other packages.
 
-1. Download the award data CSV from [SBIR.gov](https://www.sbir.gov/data-resources).
+1. Download the award file without abstracts from [SBIR.gov](https://www.sbir.gov/awards) (about 65 MB, updated monthly). The file with abstracts stops at fiscal 2023.
 2. Run:
 
 ```
