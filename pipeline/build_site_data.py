@@ -10,6 +10,7 @@ Reads companies.csv and awards.csv written by build_record.py and writes:
 """
 
 import argparse
+import datetime
 import csv
 import json
 import os
@@ -92,7 +93,8 @@ def main():
 
     os.makedirs(os.path.join(a.out, "states"), exist_ok=True)
     meta = {"source": "SBIR.gov award file, downloaded December 2026",
-            "window": "fiscal 2016 to 2025", "companies": len(rows)}
+            "window": "fiscal 2016 to 2025", "companies": len(rows),
+            "built": datetime.date.today().isoformat()}
     with open(os.path.join(a.out, "index.json"), "w", encoding="utf-8") as f:
         json.dump({"meta": meta, "cols": cols, "rows": rows}, f, ensure_ascii=False, separators=(",", ":"))
     acols = ["slug", "year", "agency", "program", "phase", "amount", "title", "fields"]
