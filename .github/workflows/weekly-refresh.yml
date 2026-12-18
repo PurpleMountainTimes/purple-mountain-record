@@ -29,18 +29,23 @@ jobs:
       - name: Describe the source file
         run: |
           ls -l award_data.csv
-          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          python - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
           import csv, collections, sys
           csv.field_size_limit(sys.maxsize)
           r = csv.DictReader(open("award_data.csv", encoding="utf-8", errors="replace"))
           print("Columns:", ", ".join(r.fieldnames or []))
-          years = collections.Counter(row.get("Award Year", "") for row in r)
+          years, dates, n = collections.Counter(), collections.Counter(), 0
+          for row in r:
+              n += 1
+              years[(row.get("Award Year") or "").strip()] += 1
+              dates[(row.get("Proposal Award Date") or "").strip()[:4]] += 1
+          print("Rows:", n)
           print()
-          print("| Award Year | Rows |")
-          print("|---|---|")
-          for y in sorted(years):
-              if y >= "2014":
-                  print(f"| {y} | {years[y]:,} |")
+          print("| Year | Rows by Award Year | Rows by award date |")
+          print("|---|---|---|")
+          for y in sorted(set(years) | set(dates)):
+              if y == "" or y >= "2014":
+                  print(f"| {y or 'blank'} | {years[y]:,} | {dates[y]:,} |")
           PY
 
       - name: Build the record
@@ -61,7 +66,7 @@ jobs:
           fi
           python pipeline/refresh_note.py
           cat refresh_note.md >> "$GITHUB_STEP_SUMMARY"
-          day=$(date +%Y-%m-%d)
+          day=$(date +%Y-%m-%d)-run$GITHUB_RUN_NUMBER
           git config user.name "Purple Mountain Times"
           git config user.email "dispatch@themillikelvin.com"
           git checkout -b "refresh-$day"
