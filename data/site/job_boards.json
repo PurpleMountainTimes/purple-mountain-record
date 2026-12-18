@@ -1,0 +1,130 @@
+{
+ "note": "Public job boards of companies in the record. Checked live by the site. Add a company by writing to dispatch@themillikelvin.com.",
+ "boards": [
+  {
+   "slug": "skydio-inc-ca",
+   "fields": [
+    "Robotics"
+   ],
+   "provider": "ashby",
+   "board": "skydio",
+   "url": "https://jobs.ashbyhq.com/skydio"
+  },
+  {
+   "slug": "astranis-space-technologies-corp-ca",
+   "fields": [
+    "Space"
+   ],
+   "provider": "greenhouse",
+   "board": "astranis",
+   "url": "https://job-boards.greenhouse.io/astranis"
+  },
+  {
+   "slug": "systems-technology-research-llc-ma",
+   "fields": [
+    "AI",
+    "Space",
+    "Robotics"
+   ],
+   "provider": "greenhouse",
+   "board": "systemstechnologyresearch",
+   "url": "https://job-boards.greenhouse.io/systemstechnologyresearch"
+  },
+  {
+   "slug": "loft-orbital-solutions-inc-ca",
+   "fields": [
+    "Space",
+    "Robotics"
+   ],
+   "provider": "lever",
+   "board": "loftorbital",
+   "url": "https://jobs.lever.co/loftorbital"
+  },
+  {
+   "slug": "hermeus-corp-ga",
+   "fields": [
+    "Space"
+   ],
+   "provider": "lever",
+   "board": "hermeus",
+   "url": "https://jobs.lever.co/hermeus"
+  },
+  {
+   "slug": "apptronik-inc-tx",
+   "fields": [
+    "Robotics"
+   ],
+   "provider": "greenhouse",
+   "board": "apptronik",
+   "url": "https://job-boards.greenhouse.io/apptronik"
+  },
+  {
+   "slug": "epirus-inc-ca",
+   "fields": [
+    "Space",
+    "Robotics"
+   ],
+   "provider": "greenhouse",
+   "board": "epirus",
+   "url": "https://job-boards.greenhouse.io/epirus"
+  },
+  {
+   "slug": "hawkeye-360-inc-va",
+   "fields": [
+    "Space"
+   ],
+   "provider": "greenhouse",
+   "board": "hawkeye360",
+   "url": "https://job-boards.greenhouse.io/hawkeye360"
+  },
+  {
+   "slug": "electra-aero-inc-va",
+   "fields": [
+    "Robotics"
+   ],
+   "provider": "greenhouse",
+   "board": "electraaero",
+   "url": "https://job-boards.greenhouse.io/electraaero"
+  },
+  {
+   "slug": "kitware-inc-ny",
+   "fields": [
+    "AI",
+    "Space",
+    "Robotics"
+   ],
+   "provider": "lever",
+   "board": "kitware",
+   "url": "https://jobs.lever.co/kitware"
+  },
+  {
+   "slug": "metron-incorporated-va",
+   "fields": [
+    "AI",
+    "Robotics"
+   ],
+   "provider": "greenhouse",
+   "board": "metron",
+   "url": "https://job-boards.greenhouse.io/metron"
+  },
+  {
+   "slug": "whisper-aero-inc-tn",
+   "fields": [
+    "Space",
+    "Robotics"
+   ],
+   "provider": "greenhouse",
+   "board": "whisperaero",
+   "url": "https://job-boards.greenhouse.io/whisperaero"
+  },
+  {
+   "slug": "elroy-air-inc-ca",
+   "fields": [
+    "Robotics"
+   ],
+   "provider": "lever",
+   "board": "elroyair",
+   "url": "https://jobs.lever.co/elroyair"
+  }
+ ]
+}

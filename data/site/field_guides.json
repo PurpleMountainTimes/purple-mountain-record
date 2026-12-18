@@ -1,0 +1,33 @@
+{
+ "note": "Plain definitions for words that appear in federal award titles. Written by the editor with AI help.",
+ "AI": [
+  ["Machine learning", "Software that learns patterns from examples instead of following hand-written rules."],
+  ["Neural network", "A model built from many simple connected units that adjust as they learn from data."],
+  ["Deep learning", "Machine learning with neural networks that have many layers. It powers most modern image and speech tools."],
+  ["Computer vision", "Teaching software to read images and video, such as spotting a crack in a bridge photo."],
+  ["Reinforcement learning", "A model learns by trial and error, earning a reward for good actions."],
+  ["Large language model", "A model trained on large amounts of text that can read, summarize and write."],
+  ["Generative AI", "Models that create new text, images or designs rather than only sorting existing ones."],
+  ["Inference", "Running a trained model to get an answer. Training is the learning; inference is the use."]
+ ],
+ "Space": [
+  ["Low Earth orbit", "The band of space up to about 2,000 kilometers high, where most satellites now fly."],
+  ["CubeSat", "A small satellite built from standard 10 centimeter cubes, cheap enough to launch in batches."],
+  ["Cislunar space", "The region between Earth and the Moon, now a focus for tracking and transport."],
+  ["Space domain awareness", "Knowing what is in orbit, where it is going and what it is doing."],
+  ["On-orbit servicing", "Refueling, repairing or moving a satellite while it stays in space."],
+  ["Propulsion", "The engines and thrusters that launch rockets and steer spacecraft."],
+  ["Payload", "What a rocket or satellite carries to do its job, such as a camera or radio."],
+  ["Deorbit", "Bringing a satellite down out of orbit so it burns up instead of becoming debris."]
+ ],
+ "Robotics": [
+  ["Autonomy", "A machine's ability to sense, decide and act without a person steering it."],
+  ["Unmanned aircraft system", "A drone plus its ground control and data links. Award titles often write UAS."],
+  ["Unmanned ground vehicle", "A robot vehicle that drives on land, written UGV."],
+  ["Swarm", "Many robots or drones that coordinate with each other to finish a task."],
+  ["Manipulator", "A robot arm, or the part of a robot that grips and moves objects."],
+  ["Exoskeleton", "A wearable frame that adds strength or support to the body."],
+  ["Teleoperation", "Driving a robot remotely, with a person in control from a distance."],
+  ["Sensor fusion", "Combining data from cameras, radar and other sensors so a robot sees its surroundings clearly."]
+ ]
+}
