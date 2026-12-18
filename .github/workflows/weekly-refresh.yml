@@ -21,7 +21,7 @@ jobs:
           python-version: "3.12"
 
       - name: Download the SBIR.gov award file
-        run: curl -fL --retry 3 --retry-delay 30 -o award_data.csv https://data.www.sbir.gov/awarddatapublic/award_data.csv
+        run: curl -fL --retry 3 --retry-delay 30 -o award_data.csv https://data.www.sbir.gov/mod_awarddatapublic_no_abstract/award_data_no_abstract.csv
 
       - name: Check the field rules
         run: python tests/test_fields.py
