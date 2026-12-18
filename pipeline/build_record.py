@@ -79,6 +79,37 @@ def plain(text):
     return DASH_ANY.sub("-", text)
 
 
+STATES = {
+    "ALABAMA": "AL", "ALASKA": "AK", "ARIZONA": "AZ", "ARKANSAS": "AR", "CALIFORNIA": "CA",
+    "COLORADO": "CO", "CONNECTICUT": "CT", "DELAWARE": "DE", "DISTRICT OF COLUMBIA": "DC",
+    "FLORIDA": "FL", "GEORGIA": "GA", "HAWAII": "HI", "IDAHO": "ID", "ILLINOIS": "IL",
+    "INDIANA": "IN", "IOWA": "IA", "KANSAS": "KS", "KENTUCKY": "KY", "LOUISIANA": "LA",
+    "MAINE": "ME", "MARYLAND": "MD", "MASSACHUSETTS": "MA", "MICHIGAN": "MI", "MINNESOTA": "MN",
+    "MISSISSIPPI": "MS", "MISSOURI": "MO", "MONTANA": "MT", "NEBRASKA": "NE", "NEVADA": "NV",
+    "NEW HAMPSHIRE": "NH", "NEW JERSEY": "NJ", "NEW MEXICO": "NM", "NEW YORK": "NY",
+    "NORTH CAROLINA": "NC", "NORTH DAKOTA": "ND", "OHIO": "OH", "OKLAHOMA": "OK", "OREGON": "OR",
+    "PENNSYLVANIA": "PA", "RHODE ISLAND": "RI", "SOUTH CAROLINA": "SC", "SOUTH DAKOTA": "SD",
+    "TENNESSEE": "TN", "TEXAS": "TX", "UTAH": "UT", "VERMONT": "VT", "VIRGINIA": "VA",
+    "WASHINGTON": "WA", "WEST VIRGINIA": "WV", "WISCONSIN": "WI", "WYOMING": "WY",
+    "PUERTO RICO": "PR", "GUAM": "GU", "VIRGIN ISLANDS": "VI", "U.S. VIRGIN ISLANDS": "VI",
+    "AMERICAN SAMOA": "AS", "NORTHERN MARIANA ISLANDS": "MP",
+}
+
+
+def state_code(text):
+    """SBIR.gov files have used both full names and two-letter codes."""
+    t = (text or "").strip().upper()
+    return STATES.get(t, t)
+
+
+def site(text):
+    """Keep websites in one plain form: example.com/path."""
+    t = (text or "").strip()
+    t = re.sub(r"^[a-z]+://", "", t, flags=re.I)
+    t = re.sub(r"^www\.", "", t, flags=re.I)
+    return t.rstrip("/")
+
+
 def to_number(text):
     text = (text or "").replace("$", "").replace(",", "").strip()
     try:
@@ -113,8 +144,8 @@ def build(src, out_dir, state_filter=None, first_year=FIRST_YEAR, last_year=LAST
             year = to_int(get(row, "year"))
             if year < first_year or (last_year and year > last_year):
                 continue
-            state = get(row, "state").upper()
-            if state_filter and state != state_filter:
+            state = state_code(get(row, "state"))
+            if state_filter and state != state_code(state_filter):
                 continue
             hits = fields_for(get(row, "title"))
             if not hits:
@@ -130,7 +161,7 @@ def build(src, out_dir, state_filter=None, first_year=FIRST_YEAR, last_year=LAST
                     "uei": uei,
                     "city": get(row, "city"),
                     "state": state,
-                    "website": get(row, "website"),
+                    "website": site(get(row, "website")),
                     "employees": 0,
                     "awards": 0,
                     "dollars": 0.0,

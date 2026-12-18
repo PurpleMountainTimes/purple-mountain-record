@@ -60,7 +60,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           rm -f award_data.csv
-          if git diff --quiet; then
+          if git diff --quiet -- data/national; then
             echo "No change in the record this week." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
