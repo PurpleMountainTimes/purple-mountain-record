@@ -42,6 +42,10 @@ COLUMNS = {
 }
 
 FIRST_YEAR = 2016
+LAST_YEAR = 2025
+# One company counts for at most this many people, so a few large
+# firms do not swamp the total.
+HEAD_CAP = 500
 
 
 def resolve_columns(header):
@@ -83,7 +87,7 @@ def company_key(uei, name, state):
     return "name:" + " ".join(name.lower().split()) + "|" + state.upper()
 
 
-def build(src, out_dir, state_filter=None, first_year=FIRST_YEAR, last_year=None):
+def build(src, out_dir, state_filter=None, first_year=FIRST_YEAR, last_year=LAST_YEAR):
     companies = {}
     awards = []
     with open(src, newline="", encoding="utf-8-sig") as f:
@@ -131,7 +135,7 @@ def build(src, out_dir, state_filter=None, first_year=FIRST_YEAR, last_year=None
             # Employee counts are company-reported at award time. Keep the latest.
             emp = to_int(get(row, "employees"))
             if emp and year >= c.get("emp_year", 0):
-                c["employees"], c["emp_year"] = emp, year
+                c["employees"], c["emp_year"] = min(emp, HEAD_CAP), year
             awards.append({
                 "company": name,
                 "uei": uei,
@@ -189,7 +193,7 @@ def main():
     p.add_argument("--out", default="data/output", help="output folder")
     p.add_argument("--state", help="two-letter state code, for example CO")
     p.add_argument("--first-year", type=int, default=FIRST_YEAR)
-    p.add_argument("--last-year", type=int)
+    p.add_argument("--last-year", type=int, default=LAST_YEAR)
     args = p.parse_args()
     n_co, n_aw = build(args.source, args.out, args.state.upper() if args.state else None,
                        args.first_year, args.last_year)

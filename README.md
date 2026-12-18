@@ -30,7 +30,7 @@ You need Python 3.9 or later. No other packages.
 python pipeline/build_record.py award_data.csv --out data/output
 ```
 
-Add `--state CO` for one state. The script writes three files: `companies.csv`, `awards.csv` and `summary.csv`.
+The script keeps fiscal years 2016 to 2025 by default. Add `--state CO` for one state, or `--last-year 2026` to include the year in progress. The script writes three files: `companies.csv`, `awards.csv` and `summary.csv`.
 
 3. Check the field rules:
 
@@ -38,17 +38,17 @@ Add `--state CO` for one state. The script writes three files: `companies.csv`, 
 python tests/test_fields.py
 ```
 
-## National totals, awards since 2016
+## National totals, fiscal 2016 to 2025
 
 | Field | Companies | Award dollars | People employed |
 |---|---|---|---|
-| AI | 1,588 | $1.63B | 50,323 |
-| Space | 1,110 | $1.65B | 48,955 |
-| Quantum | 223 | $322M | 6,106 |
-| Robotics | 1,312 | $1.87B | 56,306 |
-| All four fields | 3,406 | $5.20B | 110,542 |
+| AI | 1,501 | $1.54B | 48,352 |
+| Space | 1,087 | $1.62B | 46,378 |
+| Quantum | 174 | $251M | 5,362 |
+| Robotics | 1,274 | $1.81B | 49,486 |
+| All four fields | 3,257 | $4.96B | 101,936 |
 
-Source: SBIR.gov award file, downloaded December 2026. Some companies work in more than one field, so the field counts add up to more than the total. People employed are company-reported.
+Source: SBIR.gov award file, downloaded December 2026. These are the same totals summitpurple.com shows. Some companies work in more than one field, so the field counts add up to more than the total. People employed are company-reported, counted at no more than 500 per company.
 
 ## Principles
 

@@ -6,8 +6,9 @@ The record starts with the award file published by SBIR.gov. It lists every Smal
 
 ## Steps
 
-1. Keep awards from fiscal year 2016 onward.
+1. Keep awards from fiscal years 2016 through 2025, the last full year.
 2. Place each award in a field when its title names the field. The rules are in `pipeline/fields.py`. One award can fall in more than one field.
+   Before matching, we remove phrases that look like a field but are not: free-space optics, design space and state space; quantum dots, quantum cascade lasers, quantum wells and quantum efficiency. Entanglement in fishing gear and marine titles does not count as quantum. Generative must start a word, so regenerative does not count as AI. Manipulator counts as robotics; manipulatives, the classroom tools, do not.
 3. Group awards by company, using the federal Unique Entity ID (UEI) when the file has one, and the company name plus state when it does not.
 4. For each company, add up matched awards and dollars, note the first and last award year, and keep the most recent head count the company reported.
 5. Write one row per company, one row per award, and a summary for each field.
@@ -21,7 +22,7 @@ The record starts with the award file published by SBIR.gov. It lists every Smal
 
 ## Head counts
 
-People employed come from the source file, as each company reported them at award time. They are not independently checked until a company verifies its listing.
+People employed come from the source file, as each company reported them at award time. One company counts for at most 500 people, so a few large firms do not swamp the total. They are not independently checked until a company verifies its listing.
 
 ## Verification
 

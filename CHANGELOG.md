@@ -2,6 +2,16 @@
 
 We post changes here every month.
 
+## 0.1.1, December 2026
+
+The repository and the site now show the same count.
+
+- Window set to fiscal 2016 to 2025, the last full year. Pass `--last-year 2026` to include the year in progress.
+- Field rules now remove look-alike phrases before matching, as the site always has: free-space optics, design space, quantum dots, quantum cascade lasers, quantum efficiency, fishing-gear entanglement, regenerative and manipulatives. Tests added for each.
+- People employed are counted at no more than 500 per company, as on the site.
+- National totals: 3,257 companies, $4.96B in matched awards and 101,936 people.
+- Colorado sample: 178 companies and 588 matched awards.
+
 ## 0.1.0, December 2026
 
 First public release.
