@@ -716,6 +716,57 @@
     ]
    ],
    "checked": "2026-12-18"
+  },
+  "ninoh-inc-ny": {
+   "type": "operates as",
+   "aka": "Implicit",
+   "date": "2025-03-10",
+   "text": "Ninoh, Inc., the company behind Agolo, now operates under the name Implicit. The new name was in use by March 2025, when Implicit announced its AI platform. Its website now redirects to implicit.cloud.",
+   "sources": [
+    [
+     "Business Wire",
+     "https://www.businesswire.com/news/home/20250310550143/en/Implicit-Launches-AI-Platform-To-Revolutionize-Product-Expertise"
+    ],
+    [
+     "CB Insights",
+     "https://www.cbinsights.com/company/agolo"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "accion-systems-inc-ma": {
+   "type": "operates as",
+   "aka": "Revolution Space",
+   "date": "2024-09-18",
+   "text": "Accion Systems Inc. does business as Revolution Space. The new name was in use by September 2024, when NASA's JPL drew up a Space Act Agreement with Revolution Space. Its website now redirects to revolutionspace.com.",
+   "sources": [
+    [
+     "NASA Space Act Agreement",
+     "https://www.nasa.gov/wp-content/uploads/static/saa/domestic/41272_82-221841_BASIC_SAA.pdf"
+    ],
+    [
+     "GovTribe",
+     "https://govtribe.com/vendors/accion-systems-inc-dot-76cp1"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "hypersciences-inc-wa": {
+   "type": "operates as",
+   "aka": "General Hypersonics",
+   "date": "2025-09-22",
+   "text": "HyperSciences, Inc. does business as General Hypersonics. It set up General Hypersonics as a subsidiary in 2024, and its press releases used the new name by September 2025. Its website now redirects to generalhypersonics.com.",
+   "sources": [
+    [
+     "ACCESS Newswire via Yahoo Finance",
+     "https://finance.yahoo.com/news/hypersciences-dba-general-hypersonics-achieves-194500772.html"
+    ],
+    [
+     "EIN Presswire via National Law Review",
+     "https://natlawreview.com/press-releases/hypersciences-dba-general-hypersonics-selected-prime-latest-round-mdas-151b"
+    ]
+   ],
+   "checked": "2026-12-18"
   }
  }
 }
