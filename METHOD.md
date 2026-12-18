@@ -20,13 +20,19 @@ The record starts with the award file published by SBIR.gov. It lists every Smal
 - **State money.** Planned.
 - **Inflation.** Dollars are as awarded.
 
+## Refresh
+
+SBIR.gov updates its award file monthly. We check it every Monday. When the record changes, the check opens a pull request with old and new totals side by side. A person reviews it before it reaches the site. `data/REFRESH_LOG.md` keeps every change.
+
+Typographic dashes in federal text are swapped for plain punctuation. Nothing else in a title is changed.
+
 ## Head counts
 
 People employed come from the source file, as each company reported them at award time. One company counts for at most 500 people, so a few large firms do not swamp the total. They are not independently checked until a company verifies its listing.
 
 ## Verification
 
-Companies can confirm their own figures by writing to dispatch@themillikelvin.com. When the federal record and the company's answer match, the listing is marked Verified. Verification never changes the federal figures. It adds a second, company-confirmed layer.
+Companies can confirm their own figures with the Confirm your listing form on their page at summitpurple.com, or by writing to dispatch@themillikelvin.com. VERIFY.md has the steps. When the federal record and the company's answer match, the listing is marked Verified. Verification never changes the federal figures. It adds a second, company-confirmed layer.
 
 ## Where AI is used
 

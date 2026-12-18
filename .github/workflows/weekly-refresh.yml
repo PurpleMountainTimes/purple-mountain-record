@@ -1,0 +1,54 @@
+name: Weekly refresh
+
+on:
+  schedule:
+    - cron: "17 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download the SBIR.gov award file
+        run: curl -fL --retry 3 --retry-delay 30 -o award_data.csv https://data.www.sbir.gov/awarddatapublic/award_data.csv
+
+      - name: Check the field rules
+        run: python tests/test_fields.py
+
+      - name: Build the record
+        run: |
+          python pipeline/build_record.py award_data.csv --out data/national
+          cp data/national/summary.csv data/national_summary.csv
+          python pipeline/build_record.py award_data.csv --out data/sample/colorado --state CO
+          python pipeline/build_site_data.py data/national --out data/site
+
+      - name: Open a pull request if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -f award_data.csv
+          if git diff --quiet; then
+            echo "No change in the record this week." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python pipeline/refresh_note.py
+          cat refresh_note.md >> "$GITHUB_STEP_SUMMARY"
+          day=$(date +%Y-%m-%d)
+          git config user.name "Purple Mountain Times"
+          git config user.email "dispatch@themillikelvin.com"
+          git checkout -b "refresh-$day"
+          git add data
+          git commit -m "Weekly refresh $day"
+          git push origin "refresh-$day"
+          gh pr create --title "Weekly refresh $day" --body-file refresh_note.md --base main --head "refresh-$day" \
+            || echo "Branch refresh-$day pushed. Open the pull request by hand." >> "$GITHUB_STEP_SUMMARY"

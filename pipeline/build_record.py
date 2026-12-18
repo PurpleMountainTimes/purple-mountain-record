@@ -19,6 +19,7 @@ Needs Python 3.9 or later. No other packages.
 import argparse
 import csv
 import os
+import re
 import sys
 from collections import defaultdict
 
@@ -68,6 +69,16 @@ def resolve_columns(header):
     return found
 
 
+DASH_SPACED = re.compile(r"\s+[\u2013\u2014\u2212]\s+")
+DASH_ANY = re.compile(r"[\u2010-\u2015\u2212]")
+
+
+def plain(text):
+    """Federal text uses typographic dashes. Swap them for plain punctuation."""
+    text = DASH_SPACED.sub(", ", text or "")
+    return DASH_ANY.sub("-", text)
+
+
 def to_number(text):
     text = (text or "").replace("$", "").replace(",", "").strip()
     try:
@@ -96,7 +107,7 @@ def build(src, out_dir, state_filter=None, first_year=FIRST_YEAR, last_year=LAST
 
         def get(row, key):
             name = col.get(key)
-            return (row.get(name) or "").strip() if name else ""
+            return plain((row.get(name) or "").strip()) if name else ""
 
         for row in reader:
             year = to_int(get(row, "year"))

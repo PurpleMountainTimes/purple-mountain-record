@@ -1,9 +1,12 @@
 # Changelog
 
-We post changes here every month.
+We post changes here with every release. Data changes from the weekly refresh are in `data/REFRESH_LOG.md`.
 
-## Unreleased
+## 0.2.0, December 2026
 
+- Weekly refresh: every Monday a check downloads the SBIR.gov file, rebuilds the record and opens a pull request when anything changed.
+- Company verification: `VERIFY.md` and `data/site/verified.json`. The site's company pages carry a Confirm your listing form.
+- Typographic dashes in federal text are replaced with plain punctuation. Totals unchanged.
 - Full national record in `data/national/`: 3,257 companies and 8,473 matched awards.
 - `pipeline/build_site_data.py` and `data/site/`: search index and one awards file per state, used by the site.
 
@@ -31,6 +34,4 @@ Known difference: the totals here are rebuilt from the December 2026 award file 
 
 ## Next
 
-- Weekly refresh from federal files
-- Company verification
 - USAspending.gov awards and state dollars
