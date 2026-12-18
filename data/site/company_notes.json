@@ -4,10 +4,16 @@
   "numerica-corporation-co": {
    "type": "part acquired",
    "date": "2025-01-09",
-   "text": "Anduril Industries bought Numerica's radar and command-and-control businesses in January 2025, including the Spyglass and Spark radars and the Mimir software. Terms were not disclosed. Awards listed here were made to Numerica before the sale.",
+   "text": "Anduril Industries bought Numerica's radar and command-and-control businesses in January 2025, including the Spyglass and Spark radars and the Mimir software. Terms were not disclosed. Numerica's website, numerica.us, now redirects to anduril.com. Awards listed here were made to Numerica before the sale.",
    "sources": [
-    ["Breaking Defense", "https://breakingdefense.com/2025/01/anduril-acquires-numericas-radar-and-c2-business/"],
-    ["Washington Technology", "https://washingtontechnology.com/companies/2025/01/anduril-acquires-radar-command-and-control-businesses/402074/"]
+    [
+     "Breaking Defense",
+     "https://breakingdefense.com/2025/01/anduril-acquires-numericas-radar-and-c2-business/"
+    ],
+    [
+     "Washington Technology",
+     "https://washingtontechnology.com/companies/2025/01/anduril-acquires-radar-command-and-control-businesses/402074/"
+    ]
    ],
    "checked": "2026-12-18"
   }
