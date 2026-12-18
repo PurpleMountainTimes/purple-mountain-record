@@ -68,6 +68,7 @@ def main():
 
     by_state = defaultdict(list)
     agencies = defaultdict(lambda: defaultdict(float))
+    by_field = defaultdict(lambda: defaultdict(float))
     for w in awards:
         key = company_key(w["uei"], w["company"], w["state"])
         s = slugs.get(key)
@@ -76,11 +77,15 @@ def main():
         ag = AGENCY_SHORT.get(w["agency"], w["agency"])
         amt = round(float(w["amount"] or 0))
         agencies[s][ag] += amt
+        for fld in (w["fields"] or "").split(";"):
+            if fld:
+                by_field[s][fld] += amt
         by_state[w["state"] or "XX"].append(
             [s, int(w["year"]), ag, w["program"], w["phase"], amt, w["title"], w["fields"]])
 
     cols = ["slug", "name", "city", "state", "fields", "awards", "dollars",
-            "people", "first", "last", "website", "agency", "zip"]
+            "people", "first", "last", "website", "agency", "zip",
+            "dollars_ai", "dollars_space", "dollars_quantum", "dollars_robotics"]
     rows = []
     for c in companies:
         s = slugs[company_key(c["uei"], c["company"], c["state"])]
@@ -88,7 +93,9 @@ def main():
         rows.append([s, c["company"], nice_city(c["city"]), c["state"], c["fields"],
                      int(c["matched_awards"]), int(c["matched_dollars"]),
                      int(c["employees_reported"] or 0), int(c["first_year"]),
-                     int(c["last_year"]), c["website"], top, c.get("zip", "")])
+                     int(c["last_year"]), c["website"], top, c.get("zip", ""),
+                     round(by_field[s]["AI"]), round(by_field[s]["Space"]),
+                     round(by_field[s]["Quantum"]), round(by_field[s]["Robotics"])])
     rows.sort(key=lambda r: -r[6])
 
     os.makedirs(os.path.join(a.out, "states"), exist_ok=True)
