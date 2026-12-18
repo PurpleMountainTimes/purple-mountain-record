@@ -140,6 +140,438 @@
     ]
    ],
    "checked": "2026-12-18"
+  },
+  "episys-science-inc-ca": {
+   "type": "acquired",
+   "date": "2025-02-06",
+   "text": "Applied Intuition bought EpiSys Science (EpiSci) in February 2025. EpiSci runs as a wholly owned subsidiary. Its website now redirects to Applied Intuition.",
+   "sources": [
+    [
+     "Defense News",
+     "https://www.defensenews.com/air/2025/02/06/applied-intuition-acquires-ai-software-firm-episci/"
+    ],
+    [
+     "GovConWire",
+     "https://www.govconwire.com/articles/applied-intuition-acquires-episci"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "space-micro-inc-ca": {
+   "type": "acquired",
+   "date": "2022-01-10",
+   "text": "Voyager Space bought a majority stake in Space Micro, announced in November 2021 and completed in January 2022. Terms were not disclosed. Its website now redirects to voyagertechnologies.com.",
+   "sources": [
+    [
+     "SpaceNews",
+     "https://spacenews.com/?p=121459"
+    ],
+    [
+     "Washington Technology",
+     "https://www.washingtontechnology.com/2021/11/voyager-space-purchases-majority-ownership-of-on-board-electronics-maker/355461/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "exoanalytic-solutions-inc-ca": {
+   "type": "acquired",
+   "date": "2026-03-11",
+   "text": "Anduril agreed in March 2026 to buy ExoAnalytic Solutions and fold its team of about 130 into Anduril. The deal was subject to regulatory approval. Its website now redirects to anduril.com.",
+   "sources": [
+    [
+     "Breaking Defense",
+     "https://breakingdefense.com/2026/03/anduril-to-buy-space-missile-tracking-firm-exoanalytic/"
+    ],
+    [
+     "Air and Space Forces Magazine",
+     "https://www.airandspaceforces.com/anduril-space-portfolio-space-sensing-firm"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "qubitekk-inc-ca": {
+   "type": "acquired",
+   "date": "2025-01-06",
+   "text": "IonQ bought substantially all of Qubitekk's assets for $22 million in cash, completed in January 2025. Its website now redirects to ionq.com.",
+   "sources": [
+    [
+     "Business Wire",
+     "https://www.businesswire.com/news/home/20250106011843/en"
+    ],
+    [
+     "Quantum Computing Report",
+     "https://quantumcomputingreport.com/?p=30796"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "sa-photonics-llc-ca": {
+   "type": "acquired",
+   "date": "2021-12-16",
+   "text": "CACI bought SA Photonics for about $275 million, completed in December 2021. Its website now redirects to caci.com.",
+   "sources": [
+    [
+     "CACI",
+     "https://investor.caci.com/2021-12-16-CACI-Completes-Acquisition-of-SA-Photonics"
+    ],
+    [
+     "Washington Technology",
+     "https://www.washingtontechnology.com/2021/11/caci-to-acquire-laser-communication-tech-maker-for-275m/355624/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "orbit-logic-incorporated-md": {
+   "type": "merged",
+   "date": "2024-01-01",
+   "text": "Boecore bought Orbit Logic in February 2023. In early 2024 its owner, Enlightenment Capital, merged Boecore, Orbit Logic and two other companies into Auria. Its website now redirects to auria.space.",
+   "sources": [
+    [
+     "GovConWire",
+     "https://govconwire.com/2024/01/enlightenment-capital-merges-4-portfolio-companies-to-form-space-focused-business-auria/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "la-jolla-logic-inc-ca": {
+   "type": "merged",
+   "date": "2024-01-01",
+   "text": "Boecore bought La Jolla Logic in May 2023. In early 2024 its owner, Enlightenment Capital, merged it with three other companies into Auria. Its website now redirects to auria.space.",
+   "sources": [
+    [
+     "Washington Technology",
+     "https://washingtontechnology.com/companies/2023/05/boecore-builds-out-cyber-ai-chops-new-acquisition/386115/"
+    ],
+    [
+     "GovConWire",
+     "https://govconwire.com/2024/01/enlightenment-capital-merges-4-portfolio-companies-to-form-space-focused-business-auria/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "area-i-inc-ga": {
+   "type": "acquired",
+   "date": "2021-04-01",
+   "text": "Anduril bought Area-I in April 2021. Area-I runs as a wholly owned Anduril subsidiary under its own brand. Its website now redirects to anduril.com.",
+   "sources": [
+    [
+     "Defense News",
+     "https://defensenews.com/pentagon/2021/04/01/anduril-buys-tube-launched-drone-developer-area-i"
+    ],
+    [
+     "Georgia Governor's Office",
+     "https://gov.georgia.gov/node/20406"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "voxtel-inc-or": {
+   "type": "acquired",
+   "date": "2020-08-28",
+   "text": "Allegro MicroSystems bought Voxtel in August 2020 for $26.1 million, plus possible earn-outs. Its website now redirects to allegromicro.com.",
+   "sources": [
+    [
+     "Allegro MicroSystems SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/866291/000086629122000011/algm-20220325.htm"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "nexolve-holding-co-llc-al": {
+   "type": "acquired",
+   "date": "2025-03-10",
+   "text": "Applied Aerospace, a Stockton, California manufacturer, bought NeXolve in March 2025. NeXolve became its Advanced Materials and Deployable Systems division. Its website now redirects to applied-ad.com.",
+   "sources": [
+    [
+     "256 Today",
+     "https://256today.com/applied-aerospace-acquires-huntsville-based-nexolve-combining-deployable-space-technology-with-advanced-polymer-expertise/"
+    ],
+    [
+     "Local News Matters",
+     "https://localnewsmatters.org/2025/03/28/stocktons-applied-aerospace-acquires-firm-that-created-component-for-webb-telescope/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "enview-llc-ca": {
+   "type": "acquired",
+   "date": "2022-01-05",
+   "text": "Matterport bought Enview in January 2022 for $35.5 million in cash plus about 1.6 million Matterport shares. Its website now redirects to matterport.com.",
+   "sources": [
+    [
+     "Matterport",
+     "https://matterport.com/de/news/matterport-completes-acquisition-enview-bring-powerful-property-insights-and-analytics"
+    ],
+    [
+     "Estates Gazette",
+     "https://www.estatesgazette.co.uk/?p=1120237"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "exquadrum-inc-ca": {
+   "type": "acquired",
+   "date": "2026-05-19",
+   "text": "Mach Industries bought Exquadrum in May 2026 in a cash and equity deal valued at $50 million. Exquadrum now operates as Mach Energetics. Its website now redirects to machindustries.com.",
+   "sources": [
+    [
+     "Janes",
+     "https://www.janes.com/defence-intelligence-insights/defence-news/defence/mach-industries-adds-energetics-capabilities-with-exquadrum-acquisition"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/05/19/mach-industries-just-spent-50m-to-solve-a-major-defense-tech-problem/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "epochgeo-llc-dc": {
+   "type": "acquired",
+   "date": "2026-11-24",
+   "text": "BlackSky Technology bought EpochGeo in November 2026. Terms were not disclosed. Its website now redirects to blacksky.com.",
+   "sources": [
+    [
+     "Via Satellite",
+     "https://satellitetoday.com/imagery-and-sensing/2026/11/24/blacksky-acquires-data-fusion-company-epochgeo-to-enhance-solutions"
+    ],
+    [
+     "GovConWire",
+     "https://govconwire.com/articles/blacksky-epochgeo-acquisition-ai-space-intel"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "florida-turbine-technologies-inc-fl": {
+   "type": "acquired",
+   "date": "2019-02-27",
+   "text": "Kratos Defense bought 80.1% of Florida Turbine Technologies in February 2019 for about $60 million in cash and stock. It became the Kratos Turbine Technologies division. Its website now redirects to kratosdefense.com.",
+   "sources": [
+    [
+     "Kratos SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1069258/000162828019002263/exhibit991pressrelease.htm"
+    ],
+    [
+     "Kratos 10-K",
+     "https://www.sec.gov/Archives/edgar/data/1069258/000106925821000009/ktos-20201227.htm"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "loadpath-llc-nm": {
+   "type": "acquired",
+   "date": "2020-12-11",
+   "text": "Redwire bought LoadPath in December 2020. Its website now redirects to rdw.com.",
+   "sources": [
+    [
+     "Redwire SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1819810/000162828022017278/rdw-20220615.htm"
+    ],
+    [
+     "Via Satellite",
+     "https://www.satellitetoday.com/business/2020/12/15/redwire-acquires-satcom-engineering-company-loadpath/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "deployable-space-systems-inc-ca": {
+   "type": "acquired",
+   "date": "2021-02-17",
+   "text": "Redwire bought Deployable Space Systems in February 2021. Its website now redirects to rdw.com.",
+   "sources": [
+    [
+     "Redwire SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1819810/000162828022017278/rdw-20220615.htm"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "made-in-space-inc-fl": {
+   "type": "acquired",
+   "date": "2020-06-22",
+   "text": "Redwire bought Made In Space, through its parent In Space Group, in June 2020. Its Jacksonville site became Redwire's headquarters. Its website now redirects to rdw.com.",
+   "sources": [
+    [
+     "Redwire SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1819810/000181981022000025/rdw-20211231.htm"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "gotenna-inc-nj": {
+   "type": "acquired",
+   "date": "2025-10-09",
+   "text": "Forterra, a maker of autonomous military vehicles, bought goTenna in October 2025. Terms were not disclosed. Its website now redirects to forterra.com.",
+   "sources": [
+    [
+     "Breaking Defense",
+     "https://breakingdefense.com/2025/10/forterra-acquires-networking-company-gotenna/"
+    ],
+    [
+     "GlobeNewswire",
+     "https://www.globenewswire.com/news-release/2025/10/09/3164289/0/en/forterra-acquires-gotenna-advancing-autonomous-mission-systems-with-next-generation-communication-technology.html"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "lightsynq-technologies-inc-ma": {
+   "type": "acquired",
+   "date": "2025-05-30",
+   "text": "IonQ bought Lightsynq in May 2025 for about $306.8 million in total consideration, mostly IonQ stock. Its website now redirects to ionq.com.",
+   "sources": [
+    [
+     "IonQ SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1824920/000095017025104066/ionq-20250630.htm"
+    ],
+    [
+     "Business Wire",
+     "https://www.businesswire.com/news/home/20250603171883/en"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "ascend-integrated-technology-solutions-inc-fl": {
+   "type": "acquired",
+   "date": "2021-09-08",
+   "text": "Contegix bought Ascend Integrated in September 2021. Valiantys bought Contegix in July 2024. Ascend's website now redirects to valiantysfederal.com.",
+   "sources": [
+    [
+     "Citybiz",
+     "https://www.citybiz.co/?p=137023"
+    ],
+    [
+     "PrivSource",
+     "https://www.privsource.com/acquisitions/deal/aYSeJx"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "tomahawk-robotics-inc-fl": {
+   "type": "acquired",
+   "date": "2023-09-15",
+   "text": "AeroVironment bought Tomahawk Robotics in September 2023 for about $134 million in stock and cash. It joined AeroVironment's small drone unit. Its website now redirects to avinc.com.",
+   "sources": [
+    [
+     "AeroVironment SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1368622/000110465923101412/tm2326303d1_ex99-1.htm"
+    ],
+    [
+     "Business Wire",
+     "https://www.businesswire.com/news/home/20230918712944/en"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "techshot-inc-in": {
+   "type": "acquired",
+   "date": "2021-11-01",
+   "text": "Redwire bought Techshot in November 2021 for cash and about 3 million Redwire shares. Its website now redirects to rdw.com.",
+   "sources": [
+    [
+     "Redwire SEC filing",
+     "https://www.sec.gov/Archives/edgar/data/1819810/000162828022018389/redwire424b3.htm"
+    ],
+    [
+     "SpaceNews",
+     "https://spacenews.com/?p=120610"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "next-century-corporation-md": {
+   "type": "acquired",
+   "date": "2019-10-30",
+   "text": "CACI bought Next Century in October 2019, one of three companies it bought that month for about $105 million in total. Its website now redirects to caci.com.",
+   "sources": [
+    [
+     "GovConWire",
+     "https://www.govconwire.com/2019/10/caci-acquires-three-mission-tech-companies/"
+    ],
+    [
+     "Chertoff Group",
+     "https://chertoffgroup.com/chertoff-capital-advises-next-century-corporation-in-its-sale-to-caci-international-inc/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "kyndi-inc-ca": {
+   "type": "part acquired",
+   "date": "2024-01-18",
+   "text": "Qlik bought Kyndi's patents and technology in January 2024, and Kyndi's CEO and AI team joined Qlik. Qlik bought the assets, not the whole company. Kyndi's website now redirects to qlik.com.",
+   "sources": [
+    [
+     "Qlik",
+     "https://www.qlik.com/us/news/company/press-room/press-releases/qlik-acquires-kyndi-to-advance-ai-driven-business-outcomes"
+    ],
+    [
+     "Gunderson Dettmer",
+     "https://www.gunder.com/en/news-insights/client-news/qlik-announces-acquisition-of-intellectual-platform-from-kyndi"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "kyndi-usg-llc-va": {
+   "type": "part acquired",
+   "date": "2024-01-18",
+   "text": "Kyndi USG shares its website with Kyndi Inc. Qlik bought Kyndi's patents and technology in January 2024, and Kyndi's CEO and AI team joined Qlik. Qlik bought the assets, not the whole company. The website now redirects to qlik.com.",
+   "sources": [
+    [
+     "Qlik",
+     "https://www.qlik.com/us/news/company/press-room/press-releases/qlik-acquires-kyndi-to-advance-ai-driven-business-outcomes"
+    ],
+    [
+     "Gunderson Dettmer",
+     "https://www.gunder.com/en/news-insights/client-news/qlik-announces-acquisition-of-intellectual-platform-from-kyndi"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "robust-intelligence-inc-ca": {
+   "type": "acquired",
+   "date": "2024-09-24",
+   "text": "Cisco bought Robust Intelligence, completed in September 2024. Terms were not disclosed. Its website now redirects to cisco.com.",
+   "sources": [
+    [
+     "Cisco",
+     "https://blogs.cisco.com/news/fortifying-the-future-of-security-for-ai-cisco-announces-intent-to-acquire-robust-intelligence"
+    ],
+    [
+     "SiliconANGLE",
+     "https://siliconangle.com/2024/08/27/cisco-snaps-ai-model-data-security-startup-robust-intelligence/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "echo-ridge-llc-va": {
+   "type": "acquired",
+   "date": "2021-07-30",
+   "text": "Parsons bought Echo Ridge in July 2021 for $9.0 million, according to Parsons' annual report. Its website now redirects to parsons.com.",
+   "sources": [
+    [
+     "Parsons",
+     "https://www.parsons.com/acquisitions/"
+    ],
+    [
+     "Stratrix, quoting Parsons' 10-K",
+     "https://www.stratrix.com/companies/parsons/acquisitions"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "north-point-defense-inc-ny": {
+   "type": "acquired",
+   "date": "2025-03-03",
+   "text": "General Atomics bought North Point Defense in March 2025, through its General Atomics Integrated Intelligence unit. Terms were not disclosed. Its website now redirects to ga-intelligence.com.",
+   "sources": [
+    [
+     "General Atomics",
+     "https://www.ga.com/ga-acquires-north-point-defense"
+    ],
+    [
+     "San Diego Business Journal",
+     "https://www.sdbj.com/?p=97365"
+    ]
+   ],
+   "checked": "2026-12-18"
   }
  }
 }
