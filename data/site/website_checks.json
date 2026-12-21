@@ -1,12 +1,12 @@
 {
-"checked": "2026-12-18",
+"checked": "2026-12-21",
 "counts": {
-"ok": 2048,
-"blocked our check": 75,
-"redirects": 250,
-"no answer": 187,
+"ok": 2046,
+"blocked our check": 77,
+"redirects": 246,
+"no answer": 189,
 "error 409": 9,
-"error 404": 41,
+"error 404": 43,
 "error 402": 1,
 "error 503": 3,
 "error 502": 1,
@@ -1176,9 +1176,9 @@
 },
 "apsidal-llc-ca": {
 "listed": "apsidal.org",
-"final_domain": "apsidal.net",
-"status": 200,
-"flag": "redirects"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "aptima-inc-ma": {
 "listed": "aptima.com",
@@ -2832,14 +2832,14 @@
 },
 "catalyzeh2o-llc-ar": {
 "listed": "catalyzeh2o.com",
-"final_domain": "expireddomains.com",
-"status": 200,
-"flag": "redirects"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "cateni-inc-ca": {
 "listed": "cateni.com",
 "final_domain": "cateni.com",
-"status": 200,
+"status": 302,
 "flag": "ok"
 },
 "cavalry-heavy-industries-llc-fl": {
@@ -3421,7 +3421,7 @@
 "control-vision-inc-az": {
 "listed": "controlvisioninc.com",
 "final_domain": "controlvisioninc.com",
-"status": 200,
+"status": 302,
 "flag": "ok"
 },
 "controlx-inc-ca": {
@@ -3583,8 +3583,8 @@
 "crowdbotics-corp-ca": {
 "listed": "crowdbotics.com",
 "final_domain": "crowdbotics.com",
-"status": 200,
-"flag": "ok"
+"status": 403,
+"flag": "blocked our check"
 },
 "crown-innovations-inc-va": {
 "listed": "crownci.com",
@@ -4339,7 +4339,7 @@
 "edward-pope-dr-ca": {
 "listed": "matechgsm.com",
 "final_domain": "matechgsm.com",
-"status": 200,
+"status": 302,
 "flag": "ok"
 },
 "edwards-carl-ca": {
@@ -4488,9 +4488,9 @@
 },
 "emery-animal-health-ut": {
 "listed": "emeryanimalhealth.com",
-"final_domain": "emeryanimalhealth.com",
-"status": 200,
-"flag": "ok"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "emode-inc-co": {
 "listed": "emodephotonix.com",
@@ -5118,7 +5118,7 @@
 },
 "forcyte-llc-mo": {
 "listed": "forcyte.io",
-"final_domain": "saraylokanta.nl",
+"final_domain": "videovip.nl",
 "status": 200,
 "flag": "redirects"
 },
@@ -6624,9 +6624,9 @@
 },
 "integrated-defense-applications-llc-tx": {
 "listed": "idatechnology.com",
-"final_domain": null,
-"status": 0,
-"flag": "no answer"
+"final_domain": "idatechnology.com",
+"status": 404,
+"flag": "error 404"
 },
 "integrated-deposition-solutions-inc-nm": {
 "listed": "idsnm.com",
@@ -7572,9 +7572,9 @@
 },
 "lineaje-inc-ca": {
 "listed": "lineaje.com",
-"final_domain": "lineaje.com",
-"status": 200,
-"flag": "ok"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "linebird-inc-va": {
 "listed": "linebird.net",
@@ -8023,7 +8023,7 @@
 "materials-research-design-inc-pa": {
 "listed": "m-r-d.com",
 "final_domain": "m-r-d.com",
-"status": 200,
+"status": 302,
 "flag": "ok"
 },
 "materials-sciences-llc-pa": {
@@ -8226,9 +8226,9 @@
 },
 "metis-design-corporation-ma": {
 "listed": "MetisDesign.com",
-"final_domain": null,
-"status": 0,
-"flag": "no answer"
+"final_domain": "metisdesign.com",
+"status": 302,
+"flag": "ok"
 },
 "metis-technology-solutions-inc-nm": {
 "listed": "metis-tech.com",
@@ -8688,9 +8688,9 @@
 },
 "mza-associates-corporation-nm": {
 "listed": "mza.com",
-"final_domain": null,
-"status": 0,
-"flag": "no answer"
+"final_domain": "mza.com",
+"status": 200,
+"flag": "ok"
 },
 "mzeal-communications-inc-ma": {
 "listed": "mZeal.com",
@@ -8779,7 +8779,7 @@
 "nanosperse-llc-oh": {
 "listed": "nanosperse.com",
 "final_domain": "nanosperse.com",
-"status": 200,
+"status": 302,
 "flag": "ok"
 },
 "nanosynth-materials-and-sensors-inc-ut": {
@@ -9864,7 +9864,7 @@
 },
 "orobotix-inc-ca": {
 "listed": "seadronepro.com",
-"final_domain": "kopitogel005.com",
+"final_domain": "aminerecipes.com",
 "status": 200,
 "flag": "redirects"
 },
@@ -10213,8 +10213,8 @@
 "phase-four-inc-ca": {
 "listed": "phasefour.io",
 "final_domain": "phasefour.io",
-"status": 403,
-"flag": "blocked our check"
+"status": 200,
+"flag": "ok"
 },
 "phase-iii-physics-llc-ca": {
 "listed": "phase3physics.com",
@@ -10603,8 +10603,8 @@
 "preczn-inc-tx": {
 "listed": "preczn.com",
 "final_domain": "preczn.com",
-"status": 200,
-"flag": "ok"
+"status": 404,
+"flag": "error 404"
 },
 "predictive-llc-nc": {
 "listed": "predictive-llc.com",
@@ -10614,9 +10614,9 @@
 },
 "predictive-science-incorporated-ca": {
 "listed": "predsci.com",
-"final_domain": "predsci.com",
-"status": 200,
-"flag": "ok"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "predictiveiq-llc-fl": {
 "listed": "predictiveiq.com",
@@ -10813,8 +10813,8 @@
 "purple-rhombus-inc-tx": {
 "listed": "purple-rhombus.com",
 "final_domain": "purple-rhombus.com",
-"status": 200,
-"flag": "ok"
+"status": 403,
+"flag": "blocked our check"
 },
 "pvilion-inc-ny": {
 "listed": "pvilion.com",
@@ -11071,8 +11071,8 @@
 "quoherent-inc-al": {
 "listed": "Quoherent.com",
 "final_domain": "quoherent.com",
-"status": 200,
-"flag": "ok"
+"status": 401,
+"flag": "blocked our check"
 },
 "qusecure-inc-ca": {
 "listed": "qusecure.com",
@@ -11628,7 +11628,7 @@
 },
 "riptide-autonomous-solutions-llc-ma": {
 "listed": "riptideas.com",
-"final_domain": "agenpokerterpercaya.net",
+"final_domain": "link.me",
 "status": 200,
 "flag": "redirects"
 },
@@ -13770,9 +13770,9 @@
 },
 "tdi-novus-inc-pa": {
 "listed": "tdinovus.com",
-"final_domain": "tditek.com",
-"status": 200,
-"flag": "redirects"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "teale-engineering-llc-tx": {
 "listed": "teale.ai",
@@ -14845,7 +14845,7 @@
 "vega-wave-systems-inc-il": {
 "listed": "vegawave.com",
 "final_domain": "vegawave.com",
-"status": 200,
+"status": 302,
 "flag": "ok"
 },
 "velocity-explorations-incorporated-fl": {
@@ -15246,9 +15246,9 @@
 },
 "wask-engineering-inc-ca": {
 "listed": "waskengr.com",
-"final_domain": null,
-"status": 0,
-"flag": "no answer"
+"final_domain": "waskengr.com",
+"status": 200,
+"flag": "ok"
 },
 "wattglass-inc-ar": {
 "listed": "wattglass.com",
@@ -15588,9 +15588,9 @@
 },
 "yet-analytics-inc-md": {
 "listed": "yetanalytics.com",
-"final_domain": "vercel.com",
+"final_domain": "yetanalytics.com",
 "status": 200,
-"flag": "redirects"
+"flag": "ok"
 },
 "york-space-systems-llc-co": {
 "listed": "yorkspacesystems.com",
