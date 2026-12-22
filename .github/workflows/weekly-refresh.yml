@@ -56,6 +56,7 @@ jobs:
           python pipeline/build_site_data.py data/national --out data/site
           python pipeline/build_desk.py --site data/site --summaries data/desk/summaries --out data/site/desk
           python pipeline/build_downloads.py --site data/site --out data/site/downloads
+          python pipeline/build_profiles.py --site data/site --out data/site/profiles
 
       - name: Open a pull request if anything changed
         env:
