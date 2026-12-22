@@ -1,0 +1,395 @@
+{
+ "definition": "- A newcomer is a company whose first award of any kind in the whole SBIR.gov\n  file (every topic, every year) was a Phase I.\n- The newcomer's first year is that award's fiscal year, 2016 to 2022.\n- It moved up if it won any Phase II, on any topic, in the first year or the\n  three years after it. Every group gets the same amount of time.\n- A newcomer is in a field if a first-year Phase I title matches that field.\n- Companies are joined across years by UEI, by DUNS, and by name plus state.",
+ "first_years": [
+  2016,
+  2022
+ ],
+ "window_years": 3,
+ "source": "SBIR.gov award file",
+ "file_years": [
+  1983,
+  2026
+ ],
+ "file_awards": 219784,
+ "companies": 34537,
+ "started_above_phase_one": 440,
+ "results": {
+  "all_topics": {
+   "all": {
+    "newcomers": 7594,
+    "moved_up": 3523,
+    "percent": 46.4
+   }
+  },
+  "field": {
+   "AI": {
+    "newcomers": 367,
+    "moved_up": 170,
+    "percent": 46.3
+   },
+   "Quantum": {
+    "newcomers": 34,
+    "moved_up": 17,
+    "percent": 50.0
+   },
+   "Robotics": {
+    "newcomers": 311,
+    "moved_up": 175,
+    "percent": 56.3
+   },
+   "Space": {
+    "newcomers": 230,
+    "moved_up": 131,
+    "percent": 57.0
+   }
+  },
+  "group": {
+   "every other topic": {
+    "newcomers": 6713,
+    "moved_up": 3066,
+    "percent": 45.7
+   },
+   "our fields": {
+    "newcomers": 881,
+    "moved_up": 457,
+    "percent": 51.9
+   }
+  },
+  "other_year": {
+   "2016": {
+    "newcomers": 737,
+    "moved_up": 327,
+    "percent": 44.4
+   },
+   "2017": {
+    "newcomers": 783,
+    "moved_up": 369,
+    "percent": 47.1
+   },
+   "2018": {
+    "newcomers": 877,
+    "moved_up": 409,
+    "percent": 46.6
+   },
+   "2019": {
+    "newcomers": 1222,
+    "moved_up": 615,
+    "percent": 50.3
+   },
+   "2020": {
+    "newcomers": 1175,
+    "moved_up": 523,
+    "percent": 44.5
+   },
+   "2021": {
+    "newcomers": 1087,
+    "moved_up": 470,
+    "percent": 43.2
+   },
+   "2022": {
+    "newcomers": 832,
+    "moved_up": 353,
+    "percent": 42.4
+   }
+  },
+  "state": {
+   "": {
+    "newcomers": 1,
+    "moved_up": 1,
+    "percent": 100.0
+   },
+   "AK": {
+    "newcomers": 2,
+    "moved_up": 1,
+    "percent": 50.0
+   },
+   "AL": {
+    "newcomers": 12,
+    "moved_up": 6,
+    "percent": 50.0
+   },
+   "AR": {
+    "newcomers": 3,
+    "moved_up": 3,
+    "percent": 100.0
+   },
+   "AZ": {
+    "newcomers": 13,
+    "moved_up": 6,
+    "percent": 46.2
+   },
+   "CA": {
+    "newcomers": 214,
+    "moved_up": 110,
+    "percent": 51.4
+   },
+   "CO": {
+    "newcomers": 60,
+    "moved_up": 36,
+    "percent": 60.0
+   },
+   "CT": {
+    "newcomers": 8,
+    "moved_up": 1,
+    "percent": 12.5
+   },
+   "DC": {
+    "newcomers": 7,
+    "moved_up": 4,
+    "percent": 57.1
+   },
+   "DE": {
+    "newcomers": 4,
+    "moved_up": 1,
+    "percent": 25.0
+   },
+   "FL": {
+    "newcomers": 38,
+    "moved_up": 14,
+    "percent": 36.8
+   },
+   "GA": {
+    "newcomers": 9,
+    "moved_up": 4,
+    "percent": 44.4
+   },
+   "HI": {
+    "newcomers": 6,
+    "moved_up": 5,
+    "percent": 83.3
+   },
+   "IA": {
+    "newcomers": 6,
+    "moved_up": 3,
+    "percent": 50.0
+   },
+   "ID": {
+    "newcomers": 2,
+    "moved_up": 0,
+    "percent": 0.0
+   },
+   "IL": {
+    "newcomers": 16,
+    "moved_up": 7,
+    "percent": 43.8
+   },
+   "IN": {
+    "newcomers": 15,
+    "moved_up": 5,
+    "percent": 33.3
+   },
+   "KS": {
+    "newcomers": 4,
+    "moved_up": 3,
+    "percent": 75.0
+   },
+   "KY": {
+    "newcomers": 2,
+    "moved_up": 0,
+    "percent": 0.0
+   },
+   "LA": {
+    "newcomers": 3,
+    "moved_up": 1,
+    "percent": 33.3
+   },
+   "MA": {
+    "newcomers": 55,
+    "moved_up": 28,
+    "percent": 50.9
+   },
+   "MD": {
+    "newcomers": 32,
+    "moved_up": 18,
+    "percent": 56.2
+   },
+   "ME": {
+    "newcomers": 1,
+    "moved_up": 0,
+    "percent": 0.0
+   },
+   "MI": {
+    "newcomers": 11,
+    "moved_up": 4,
+    "percent": 36.4
+   },
+   "MN": {
+    "newcomers": 10,
+    "moved_up": 5,
+    "percent": 50.0
+   },
+   "MO": {
+    "newcomers": 5,
+    "moved_up": 3,
+    "percent": 60.0
+   },
+   "MS": {
+    "newcomers": 1,
+    "moved_up": 0,
+    "percent": 0.0
+   },
+   "MT": {
+    "newcomers": 3,
+    "moved_up": 0,
+    "percent": 0.0
+   },
+   "NC": {
+    "newcomers": 15,
+    "moved_up": 9,
+    "percent": 60.0
+   },
+   "ND": {
+    "newcomers": 1,
+    "moved_up": 0,
+    "percent": 0.0
+   },
+   "NE": {
+    "newcomers": 3,
+    "moved_up": 3,
+    "percent": 100.0
+   },
+   "NH": {
+    "newcomers": 4,
+    "moved_up": 3,
+    "percent": 75.0
+   },
+   "NJ": {
+    "newcomers": 9,
+    "moved_up": 3,
+    "percent": 33.3
+   },
+   "NM": {
+    "newcomers": 8,
+    "moved_up": 6,
+    "percent": 75.0
+   },
+   "NV": {
+    "newcomers": 1,
+    "moved_up": 0,
+    "percent": 0.0
+   },
+   "NY": {
+    "newcomers": 39,
+    "moved_up": 17,
+    "percent": 43.6
+   },
+   "OH": {
+    "newcomers": 22,
+    "moved_up": 14,
+    "percent": 63.6
+   },
+   "OK": {
+    "newcomers": 6,
+    "moved_up": 4,
+    "percent": 66.7
+   },
+   "OR": {
+    "newcomers": 14,
+    "moved_up": 7,
+    "percent": 50.0
+   },
+   "PA": {
+    "newcomers": 32,
+    "moved_up": 20,
+    "percent": 62.5
+   },
+   "RI": {
+    "newcomers": 3,
+    "moved_up": 2,
+    "percent": 66.7
+   },
+   "SC": {
+    "newcomers": 4,
+    "moved_up": 3,
+    "percent": 75.0
+   },
+   "SD": {
+    "newcomers": 1,
+    "moved_up": 1,
+    "percent": 100.0
+   },
+   "TN": {
+    "newcomers": 5,
+    "moved_up": 3,
+    "percent": 60.0
+   },
+   "TX": {
+    "newcomers": 67,
+    "moved_up": 32,
+    "percent": 47.8
+   },
+   "UT": {
+    "newcomers": 7,
+    "moved_up": 4,
+    "percent": 57.1
+   },
+   "VA": {
+    "newcomers": 55,
+    "moved_up": 33,
+    "percent": 60.0
+   },
+   "VT": {
+    "newcomers": 2,
+    "moved_up": 1,
+    "percent": 50.0
+   },
+   "WA": {
+    "newcomers": 25,
+    "moved_up": 16,
+    "percent": 64.0
+   },
+   "WI": {
+    "newcomers": 8,
+    "moved_up": 4,
+    "percent": 50.0
+   },
+   "WV": {
+    "newcomers": 3,
+    "moved_up": 1,
+    "percent": 33.3
+   },
+   "WY": {
+    "newcomers": 4,
+    "moved_up": 2,
+    "percent": 50.0
+   }
+  },
+  "year": {
+   "2016": {
+    "newcomers": 46,
+    "moved_up": 23,
+    "percent": 50.0
+   },
+   "2017": {
+    "newcomers": 57,
+    "moved_up": 27,
+    "percent": 47.4
+   },
+   "2018": {
+    "newcomers": 84,
+    "moved_up": 46,
+    "percent": 54.8
+   },
+   "2019": {
+    "newcomers": 149,
+    "moved_up": 103,
+    "percent": 69.1
+   },
+   "2020": {
+    "newcomers": 210,
+    "moved_up": 106,
+    "percent": 50.5
+   },
+   "2021": {
+    "newcomers": 178,
+    "moved_up": 73,
+    "percent": 41.0
+   },
+   "2022": {
+    "newcomers": 157,
+    "moved_up": 79,
+    "percent": 50.3
+   }
+  }
+ }
+}

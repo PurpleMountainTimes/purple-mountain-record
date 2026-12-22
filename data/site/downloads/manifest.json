@@ -1,0 +1,266 @@
+{
+ "source": "SBIR.gov award file, downloaded December 2026, fiscal 2016 to 2025",
+ "built": "2026-12-18",
+ "states": {
+  "AK": {
+   "companies": 3,
+   "awards": 4,
+   "dollars": 1089958
+  },
+  "AL": {
+   "companies": 52,
+   "awards": 200,
+   "dollars": 92328755
+  },
+  "AR": {
+   "companies": 13,
+   "awards": 22,
+   "dollars": 11102288
+  },
+  "AZ": {
+   "companies": 63,
+   "awards": 162,
+   "dollars": 93596271
+  },
+  "CA": {
+   "companies": 727,
+   "awards": 1926,
+   "dollars": 1134926539
+  },
+  "CO": {
+   "companies": 178,
+   "awards": 588,
+   "dollars": 306548187
+  },
+  "CT": {
+   "companies": 37,
+   "awards": 85,
+   "dollars": 46819047
+  },
+  "DC": {
+   "companies": 28,
+   "awards": 54,
+   "dollars": 38490279
+  },
+  "DE": {
+   "companies": 17,
+   "awards": 31,
+   "dollars": 12389572
+  },
+  "FL": {
+   "companies": 151,
+   "awards": 270,
+   "dollars": 142926643
+  },
+  "GA": {
+   "companies": 51,
+   "awards": 109,
+   "dollars": 61093783
+  },
+  "HI": {
+   "companies": 20,
+   "awards": 80,
+   "dollars": 46244543
+  },
+  "IA": {
+   "companies": 11,
+   "awards": 17,
+   "dollars": 10892455
+  },
+  "ID": {
+   "companies": 9,
+   "awards": 17,
+   "dollars": 8617147
+  },
+  "IL": {
+   "companies": 64,
+   "awards": 145,
+   "dollars": 73053327
+  },
+  "IN": {
+   "companies": 47,
+   "awards": 81,
+   "dollars": 29907153
+  },
+  "KS": {
+   "companies": 15,
+   "awards": 42,
+   "dollars": 20564979
+  },
+  "KY": {
+   "companies": 13,
+   "awards": 28,
+   "dollars": 13231762
+  },
+  "LA": {
+   "companies": 13,
+   "awards": 29,
+   "dollars": 20967695
+  },
+  "MA": {
+   "companies": 217,
+   "awards": 713,
+   "dollars": 432712516
+  },
+  "MD": {
+   "companies": 140,
+   "awards": 390,
+   "dollars": 211310143
+  },
+  "ME": {
+   "companies": 6,
+   "awards": 10,
+   "dollars": 6112856
+  },
+  "MI": {
+   "companies": 55,
+   "awards": 161,
+   "dollars": 98974086
+  },
+  "MN": {
+   "companies": 30,
+   "awards": 70,
+   "dollars": 43607931
+  },
+  "MO": {
+   "companies": 16,
+   "awards": 36,
+   "dollars": 20065594
+  },
+  "MS": {
+   "companies": 5,
+   "awards": 11,
+   "dollars": 3765829
+  },
+  "MT": {
+   "companies": 11,
+   "awards": 50,
+   "dollars": 21443886
+  },
+  "NC": {
+   "companies": 62,
+   "awards": 128,
+   "dollars": 91478643
+  },
+  "ND": {
+   "companies": 3,
+   "awards": 4,
+   "dollars": 1598511
+  },
+  "NE": {
+   "companies": 7,
+   "awards": 11,
+   "dollars": 4272046
+  },
+  "NH": {
+   "companies": 17,
+   "awards": 97,
+   "dollars": 55913245
+  },
+  "NJ": {
+   "companies": 47,
+   "awards": 106,
+   "dollars": 63448573
+  },
+  "NM": {
+   "companies": 34,
+   "awards": 104,
+   "dollars": 64226396
+  },
+  "NV": {
+   "companies": 14,
+   "awards": 18,
+   "dollars": 6258988
+  },
+  "NY": {
+   "companies": 166,
+   "awards": 371,
+   "dollars": 221842063
+  },
+  "OH": {
+   "companies": 100,
+   "awards": 270,
+   "dollars": 133624668
+  },
+  "OK": {
+   "companies": 17,
+   "awards": 50,
+   "dollars": 25925825
+  },
+  "OR": {
+   "companies": 42,
+   "awards": 82,
+   "dollars": 37442953
+  },
+  "PA": {
+   "companies": 100,
+   "awards": 334,
+   "dollars": 291235503
+  },
+  "PR": {
+   "companies": 1,
+   "awards": 1,
+   "dollars": 274999
+  },
+  "RI": {
+   "companies": 14,
+   "awards": 25,
+   "dollars": 11947652
+  },
+  "SC": {
+   "companies": 8,
+   "awards": 20,
+   "dollars": 8832520
+  },
+  "SD": {
+   "companies": 7,
+   "awards": 11,
+   "dollars": 5222540
+  },
+  "TN": {
+   "companies": 29,
+   "awards": 55,
+   "dollars": 31111389
+  },
+  "TX": {
+   "companies": 212,
+   "awards": 503,
+   "dollars": 248417914
+  },
+  "UT": {
+   "companies": 33,
+   "awards": 69,
+   "dollars": 80820435
+  },
+  "VA": {
+   "companies": 216,
+   "awards": 604,
+   "dollars": 368115711
+  },
+  "VT": {
+   "companies": 12,
+   "awards": 28,
+   "dollars": 19446840
+  },
+  "WA": {
+   "companies": 81,
+   "awards": 164,
+   "dollars": 140440855
+  },
+  "WI": {
+   "companies": 20,
+   "awards": 33,
+   "dollars": 18486235
+  },
+  "WV": {
+   "companies": 12,
+   "awards": 31,
+   "dollars": 16615508
+  },
+  "WY": {
+   "companies": 10,
+   "awards": 21,
+   "dollars": 9992300
+  }
+ }
+}
