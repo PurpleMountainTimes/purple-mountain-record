@@ -1,0 +1,20 @@
+name: Findings
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  phase-two:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download the SBIR.gov award file
+        run: curl -fL --retry 3 --retry-delay 30 -o award_data.csv https://data.www.sbir.gov/mod_awarddatapublic_no_abstract/award_data_no_abstract.csv
+      - name: Test the Phase II finding
+        run: python pipeline/phase_two.py award_data.csv --out data/findings/phase_two.json
