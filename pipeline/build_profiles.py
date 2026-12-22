@@ -77,8 +77,8 @@ def main():
             f1, f2 = p1[0]["year"], p2[0]["year"]
             t = f"That includes {plural(len(p1), 'Phase I award')} to test ideas and {plural(len(p2), 'larger Phase II award')} to build them."
             if f2 > f1: t += f" Its first Phase II came {plural(f2 - f1, 'year')} after its first Phase I in this record."
-        elif p2: t = f"{'Its award is' if len(p2) == 1 else 'All ' + str(len(p2)) + ' awards are'} Phase II, the larger kind that pays to build an idea."
-        else: t = f"{'Its award is' if len(p1) == 1 else 'All ' + str(len(p1)) + ' awards are'} Phase I, the first step, which pays to test an idea."
+        elif p2: t = f"{'Its award is' if len(p2) == 1 else ('Both' if len(p2) == 2 else 'All ' + str(len(p2))) + ' awards are'} Phase II, the larger kind that pays to build an idea."
+        else: t = f"{'Its award is' if len(p1) == 1 else ('Both' if len(p1) == 2 else 'All ' + str(len(p1))) + ' awards are'} Phase I, the first step, which pays to test an idea."
         text.append(t)
         if len(ags) == 1: t = f"All of the money came from {agency(ags[0][0])}."
         else: t = f"{agency(ags[0][0], True)} paid the most, {money(ags[0][1][1])} of {money(total)}. In all, {len(ags)} agencies funded its work."
