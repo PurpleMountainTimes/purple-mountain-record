@@ -18,7 +18,7 @@ import urllib.error
 import urllib.request
 from urllib.parse import urlparse
 
-UA = "PurpleMountainTimesBot/1.0 (+https://summitpurple.com; dispatch@themillikelvin.com)"
+UA = "PurpleMountainTimesBot/1.0 (+https://summitpurple.com; basecamp@summitpurple.com)"
 TWO_PART = {"co.uk", "com.au", "co.in", "co.jp", "com.br", "co.il"}
 
 

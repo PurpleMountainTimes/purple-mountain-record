@@ -4,7 +4,7 @@ Thank you for helping keep the record accurate.
 
 ## Report an error
 
-Open an issue with the company name, the award, what looks wrong and a link to the public record that shows it. You can also write to dispatch@themillikelvin.com.
+Open an issue with the company name, the award, what looks wrong and a link to the public record that shows it. You can also write to basecamp@summitpurple.com.
 
 ## Improve the field rules
 

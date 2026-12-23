@@ -25,7 +25,7 @@ jobs:
         run: |
           day=$(date +%Y-%m-%d)-run$GITHUB_RUN_NUMBER
           git config user.name "Purple Mountain Times"
-          git config user.email "dispatch@themillikelvin.com"
+          git config user.email "basecamp@summitpurple.com"
           git checkout -b "websites-$day"
           git add data/site/website_checks.json
           git commit -m "Website check $day" || exit 0

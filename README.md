@@ -78,4 +78,4 @@ Code: MIT, see `LICENSE`. Data built by this project: CC BY 4.0, see `DATA_LICEN
 
 ## Contact
 
-Tips, corrections and listings: dispatch@themillikelvin.com
+Tips, corrections and listings: basecamp@summitpurple.com

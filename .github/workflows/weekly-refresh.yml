@@ -71,7 +71,7 @@ jobs:
           cat refresh_note.md >> "$GITHUB_STEP_SUMMARY"
           day=$(date +%Y-%m-%d)-run$GITHUB_RUN_NUMBER
           git config user.name "Purple Mountain Times"
-          git config user.email "dispatch@themillikelvin.com"
+          git config user.email "basecamp@summitpurple.com"
           git checkout -b "refresh-$day"
           git add data
           git commit -m "Weekly refresh $day"

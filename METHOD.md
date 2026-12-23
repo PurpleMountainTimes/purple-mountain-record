@@ -32,7 +32,7 @@ People employed come from the source file, as each company reported them at awar
 
 ## Verification
 
-Companies can confirm their own figures with the Confirm your listing form on their page at summitpurple.com, or by writing to dispatch@themillikelvin.com. VERIFY.md has the steps. When the federal record and the company's answer match, the listing is marked Verified. Verification never changes the federal figures. It adds a second, company-confirmed layer.
+Companies can confirm their own figures with the Confirm your listing form on their page at summitpurple.com, or by writing to basecamp@summitpurple.com. VERIFY.md has the steps. When the federal record and the company's answer match, the listing is marked Verified. Verification never changes the federal figures. It adds a second, company-confirmed layer.
 
 ## Where AI is used
 
