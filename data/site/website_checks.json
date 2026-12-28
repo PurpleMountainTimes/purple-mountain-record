@@ -1,17 +1,17 @@
 {
-"checked": "2026-12-18",
+"checked": "2026-12-28",
 "counts": {
-"ok": 2048,
-"blocked our check": 75,
-"redirects": 250,
-"no answer": 187,
+"ok": 2046,
+"blocked our check": 76,
+"redirects": 245,
+"no answer": 190,
 "error 409": 9,
 "error 404": 41,
 "error 402": 1,
 "error 503": 3,
-"error 502": 1,
-"error 500": 3,
-"error 522": 2,
+"error 522": 3,
+"error 502": 2,
+"error 500": 4,
 "error 521": 1,
 "error 421": 1
 },
@@ -115,8 +115,8 @@
 "a-t-e-solutions-inc-ca": {
 "listed": "BestTest.com",
 "final_domain": "besttest.com",
-"status": 200,
-"flag": "ok"
+"status": 500,
+"flag": "error 500"
 },
 "a10-systems-inc-d-b-a-airanaculus-ma": {
 "listed": "AiRANACULUS.com",
@@ -1117,8 +1117,8 @@
 "applied-optimization-inc-oh": {
 "listed": "appliedo.com",
 "final_domain": "appliedo.com",
-"status": 200,
-"flag": "ok"
+"status": 502,
+"flag": "error 502"
 },
 "applied-particle-technology-inc-mo": {
 "listed": "appliedparticletechnology.com",
@@ -1176,9 +1176,9 @@
 },
 "apsidal-llc-ca": {
 "listed": "apsidal.org",
-"final_domain": "apsidal.net",
-"status": 200,
-"flag": "redirects"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "aptima-inc-ma": {
 "listed": "aptima.com",
@@ -1668,9 +1668,9 @@
 },
 "atsp-innovations-inc-tx": {
 "listed": "atspinnovations.com",
-"final_domain": "atspinnovations.com",
-"status": 200,
-"flag": "ok"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "attollo-engineering-llc-ca": {
 "listed": "attolloengineering.com",
@@ -2322,9 +2322,9 @@
 },
 "blue-force-technologies-inc-nc": {
 "listed": "blueforcetech.com",
-"final_domain": "blueforcetech.com",
-"status": 404,
-"flag": "error 404"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "blue-ridge-envisioneering-inc-va": {
 "listed": "br-envision.com",
@@ -2832,9 +2832,9 @@
 },
 "catalyzeh2o-llc-ar": {
 "listed": "catalyzeh2o.com",
-"final_domain": "expireddomains.com",
-"status": 200,
-"flag": "redirects"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "cateni-inc-ca": {
 "listed": "cateni.com",
@@ -3583,8 +3583,8 @@
 "crowdbotics-corp-ca": {
 "listed": "crowdbotics.com",
 "final_domain": "crowdbotics.com",
-"status": 200,
-"flag": "ok"
+"status": 403,
+"flag": "blocked our check"
 },
 "crown-innovations-inc-va": {
 "listed": "crownci.com",
@@ -3624,9 +3624,9 @@
 },
 "cubic-aerospace-llc-va": {
 "listed": "ibeos.com",
-"final_domain": "ibeos.com",
+"final_domain": "tridsys.com",
 "status": 200,
-"flag": "ok"
+"flag": "redirects"
 },
 "curable-composites-inc-co": {
 "listed": "curablecomposites.com",
@@ -4614,9 +4614,9 @@
 },
 "engine-research-associates-inc-in": {
 "listed": "ericksonmotors.com",
-"final_domain": "netsolhost.com",
+"final_domain": "ericksonmotors.com",
 "status": 200,
-"flag": "redirects"
+"flag": "ok"
 },
 "engineer-ai-corp-ca": {
 "listed": "builder.ai",
@@ -4968,9 +4968,9 @@
 },
 "felix-biotechnology-inc-ca": {
 "listed": "felixbt.com",
-"final_domain": null,
-"status": 0,
-"flag": "no answer"
+"final_domain": "felixbt.com",
+"status": 200,
+"flag": "ok"
 },
 "femtosense-inc-ca": {
 "listed": "femtosense.ai",
@@ -5052,9 +5052,9 @@
 },
 "flightprofiler-llc-oh": {
 "listed": "flightprofiler.com",
-"final_domain": null,
-"status": 0,
-"flag": "no answer"
+"final_domain": "flightprofiler.com",
+"status": 200,
+"flag": "ok"
 },
 "florida-turbine-technologies-inc-fl": {
 "listed": "fttcompanies.com",
@@ -5118,7 +5118,7 @@
 },
 "forcyte-llc-mo": {
 "listed": "forcyte.io",
-"final_domain": "saraylokanta.nl",
+"final_domain": "belevenissenborderline.nl",
 "status": 200,
 "flag": "redirects"
 },
@@ -5233,8 +5233,8 @@
 "fuse-integration-inc-ca": {
 "listed": "fuseintegration.com",
 "final_domain": "fuseintegration.com",
-"status": 403,
-"flag": "blocked our check"
+"status": 200,
+"flag": "ok"
 },
 "futuresthrive-ltd-ct": {
 "listed": "futuresthrive.com",
@@ -6199,8 +6199,8 @@
 "icon-technology-inc-tx": {
 "listed": "iconbuild.com",
 "final_domain": "iconbuild.com",
-"status": 200,
-"flag": "ok"
+"status": 403,
+"flag": "blocked our check"
 },
 "idare-llc-tx": {
 "listed": "idare.io",
@@ -7572,9 +7572,9 @@
 },
 "lineaje-inc-ca": {
 "listed": "lineaje.com",
-"final_domain": "lineaje.com",
-"status": 200,
-"flag": "ok"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "linebird-inc-va": {
 "listed": "linebird.net",
@@ -9864,7 +9864,7 @@
 },
 "orobotix-inc-ca": {
 "listed": "seadronepro.com",
-"final_domain": "kopitogel005.com",
+"final_domain": "aminerecipes.com",
 "status": 200,
 "flag": "redirects"
 },
@@ -10189,8 +10189,8 @@
 "persistent-systems-llc-ny": {
 "listed": "persistentsystems.com",
 "final_domain": "persistentsystems.com",
-"status": 403,
-"flag": "blocked our check"
+"status": 200,
+"flag": "ok"
 },
 "personal-genome-diagnostics-inc-md": {
 "listed": "personalgenome.com",
@@ -10213,8 +10213,8 @@
 "phase-four-inc-ca": {
 "listed": "phasefour.io",
 "final_domain": "phasefour.io",
-"status": 403,
-"flag": "blocked our check"
+"status": 200,
+"flag": "ok"
 },
 "phase-iii-physics-llc-ca": {
 "listed": "phase3physics.com",
@@ -10603,8 +10603,8 @@
 "preczn-inc-tx": {
 "listed": "preczn.com",
 "final_domain": "preczn.com",
-"status": 200,
-"flag": "ok"
+"status": 404,
+"flag": "error 404"
 },
 "predictive-llc-nc": {
 "listed": "predictive-llc.com",
@@ -11071,8 +11071,8 @@
 "quoherent-inc-al": {
 "listed": "Quoherent.com",
 "final_domain": "quoherent.com",
-"status": 200,
-"flag": "ok"
+"status": 401,
+"flag": "blocked our check"
 },
 "qusecure-inc-ca": {
 "listed": "qusecure.com",
@@ -11436,9 +11436,9 @@
 },
 "remote-sensing-solutions-inc-ma": {
 "listed": "remotesensingsolutions.com",
-"final_domain": "remotesensingsolutions.com",
-"status": 200,
-"flag": "ok"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "renu-robotics-corp-tx": {
 "listed": "renubot.com",
@@ -11628,7 +11628,7 @@
 },
 "riptide-autonomous-solutions-llc-ma": {
 "listed": "riptideas.com",
-"final_domain": "agenpokerterpercaya.net",
+"final_domain": "wdslotkokitoto.co",
 "status": 200,
 "flag": "redirects"
 },
@@ -12193,8 +12193,8 @@
 "se-community-resources-llc-nc": {
 "listed": "southeastcommunityresources.org",
 "final_domain": "southeastcommunityresources.org",
-"status": 200,
-"flag": "ok"
+"status": 403,
+"flag": "blocked our check"
 },
 "seacoast-science-inc-ca": {
 "listed": "seacoastscience.com",
@@ -13128,9 +13128,9 @@
 },
 "spectranetix-inc-ca": {
 "listed": "spectranetix.com",
-"final_domain": "pacific-defense.com",
-"status": 200,
-"flag": "redirects"
+"final_domain": "spectranetix.com",
+"status": 403,
+"flag": "blocked our check"
 },
 "spectredge-wireless-inc-va": {
 "listed": "spectredge.com",
@@ -13338,7 +13338,7 @@
 },
 "stoicheia-inc-il": {
 "listed": "stoicheia.ai",
-"final_domain": "shionaga3.com",
+"final_domain": "bandot4d.co",
 "status": 200,
 "flag": "redirects"
 },
@@ -13770,9 +13770,9 @@
 },
 "tdi-novus-inc-pa": {
 "listed": "tdinovus.com",
-"final_domain": "tditek.com",
-"status": 200,
-"flag": "redirects"
+"final_domain": null,
+"status": 0,
+"flag": "no answer"
 },
 "teale-engineering-llc-tx": {
 "listed": "teale.ai",
@@ -14124,9 +14124,9 @@
 },
 "thirdspace-inc-wi": {
 "listed": "thirdspace.us",
-"final_domain": null,
-"status": 0,
-"flag": "no answer"
+"final_domain": "thirdspace.us",
+"status": 200,
+"flag": "ok"
 },
 "thor-solutions-llc-va": {
 "listed": "thorsolutions.us",
@@ -14569,8 +14569,8 @@
 "ultramet-ca": {
 "listed": "ultramet.com",
 "final_domain": "ultramet.com",
-"status": 200,
-"flag": "ok"
+"status": 522,
+"flag": "error 522"
 },
 "ultrasonic-technology-solutions-llc-tn": {
 "listed": "ultratechsol.com",
@@ -15246,9 +15246,9 @@
 },
 "wask-engineering-inc-ca": {
 "listed": "waskengr.com",
-"final_domain": null,
-"status": 0,
-"flag": "no answer"
+"final_domain": "waskengr.com",
+"status": 200,
+"flag": "ok"
 },
 "wattglass-inc-ar": {
 "listed": "wattglass.com",
@@ -15588,9 +15588,9 @@
 },
 "yet-analytics-inc-md": {
 "listed": "yetanalytics.com",
-"final_domain": "vercel.com",
+"final_domain": "yetanalytics.com",
 "status": 200,
-"flag": "redirects"
+"flag": "ok"
 },
 "york-space-systems-llc-co": {
 "listed": "yorkspacesystems.com",
@@ -15643,8 +15643,8 @@
 "zebra-analytix-inc-ar": {
 "listed": "zebraanalytix.com",
 "final_domain": "zebraanalytix.com",
-"status": 403,
-"flag": "blocked our check"
+"status": 200,
+"flag": "ok"
 },
 "zecoat-corporation-il": {
 "listed": "zecoat.com",
